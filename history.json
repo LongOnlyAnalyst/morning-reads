@@ -789,7 +789,7 @@
   "source": "European Central Bank (Financial Stability Review)",
   "date": "2026-11-18",
   "listedOn": "2026-11-19",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/does-the-stock-market-stigmatize-banks-that-borrow-from-the-fed/",
@@ -829,7 +829,7 @@
   "source": "Dallas Fed Economics (Chudik, Kilian, Zhou)",
   "date": "2026-11-19",
   "listedOn": "2026-11-20",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/consumers-can-handle-stock-crash",
@@ -845,7 +845,7 @@
   "source": "NBER Working Paper 36032 (Van Nieuwerburgh, Su)",
   "date": "2026-11-16",
   "listedOn": "2026-11-20",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.citadelsecurities.com/news-and-insights/macro-thoughts/decapit-ai-tion/",
@@ -877,7 +877,7 @@
   "source": "Epoch AI Data Insight (Josh You)",
   "date": "2026-11-18",
   "listedOn": "2026-11-22",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.brookings.edu/articles/the-tax-code-already-has-an-ai-policy-it-pays-companies-to-borrow/",
@@ -997,7 +997,7 @@
   "source": "Bank of England, Bank Underground (Bandera, Bluwstein, Kumhof, Salgado-Moreno, Stevens)",
   "date": "2026-11-26",
   "listedOn": "2026-11-26",
-  "status": "listed"
+  "status": "top"
  },
  {
   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html",
@@ -1037,7 +1037,7 @@
   "source": "VoxEU/CEPR (Bryan Kelly, Yinan Su, Chao Zhang)",
   "date": "2026-11-26",
   "listedOn": "2026-11-27",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.goldmansachs.com/insights/the-markets/how-hedge-funds-are-navigating-stock-market-volatility",
@@ -1045,7 +1045,7 @@
   "source": "Goldman Sachs, The Markets (Vincent Lin, Prime Insights and Analytics)",
   "date": "2026-11-25",
   "listedOn": "2026-11-27",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.bankofcanada.ca/2026/11/canadas-monetary-policy-framework-a-trusted-anchor-in-uncertain-waters/",
@@ -1053,7 +1053,7 @@
   "source": "Bank of Canada (Governor Tiff Macklem, speech)",
   "date": "2026-11-24",
   "listedOn": "2026-11-27",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/policy-driven-trade-imbalances-case-sovereign-wealth-funds",
@@ -1069,6 +1069,30 @@
   "source": "NBER Working Paper 36038 (Cong, Liao, Prasad, Zhang)",
   "date": "2026-11-23",
   "listedOn": "2026-11-27",
+  "status": "listed"
+ },
+ {
+  "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+  "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+  "source": "SemiAnalysis (Kimbo Chen et al.; paid post, substantive free section)",
+  "date": "2026-11-27",
+  "listedOn": "2026-11-29",
+  "status": "top"
+ },
+ {
+  "url": "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector",
+  "title": "Banking across borders: where to lend from differs by sector",
+  "source": "BIS Working Paper 1400 (Casanova, Cerutti, Pradhan)",
+  "date": "2026-11-27",
+  "listedOn": "2026-11-29",
+  "status": "top"
+ },
+ {
+  "url": "https://www.construction-physics.com/p/the-invention-algorithm",
+  "title": "The Invention Algorithm",
+  "source": "Construction Physics (Brian Potter)",
+  "date": "2026-11-27",
+  "listedOn": "2026-11-29",
   "status": "listed"
  }
 ]

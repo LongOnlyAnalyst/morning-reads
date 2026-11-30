@@ -1,5 +1,48 @@
 [
  {
+  "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+  "source": "SemiAnalysis (Kimbo Chen et al.; paid post, substantive free section)",
+  "date": "2026-11-27",
+  "min": 26,
+  "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+  "why": "SemiAnalysis's InferenceX benchmarks show Trainium3 with vLLM beating every accelerator except Vera Rubin on inference performance per TCO dollar, and at a typical 135 tokens/s/user it earns a 73.5% modeled gross margin versus 53% for GB300, despite only 17% of Blackwell Ultra's FP4 flops and half its HBM. That is a hardware-level case that Amazon's custom silicon is now a real price competitor to Nvidia on inference, which bears on Nvidia's pricing power and AWS's AI margins.",
+  "tags": [
+   "AI compute",
+   "semiconductors",
+   "inference economics"
+  ],
+  "paywall": true,
+  "top": true
+ },
+ {
+  "title": "Banking across borders: where to lend from differs by sector",
+  "source": "BIS Working Paper 1400 (Casanova, Cerutti, Pradhan)",
+  "date": "2026-11-27",
+  "min": 3,
+  "url": "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector",
+  "why": "Using confidential BIS locational banking data by bank nationality, booking location and borrower country, the authors show cross-border bank lending to non-bank financial institutions has grown since 2022 to levels comparable with lending to non-financial firms, concentrated in advanced economies and offshore centres. Banks book non-financial loans close to borrowers because of information frictions, while NBFI lending follows looser patterns, which matters for tracing where bank-to-NBFI exposures actually sit.",
+  "tags": [
+   "non-banks",
+   "global banking",
+   "financial stability"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "The Invention Algorithm",
+  "source": "Construction Physics (Brian Potter)",
+  "date": "2026-11-27",
+  "min": 30,
+  "url": "https://www.construction-physics.com/p/the-invention-algorithm",
+  "why": "Drawing on invention histories from the maser to xerography, Potter argues that the first milestone is nearly always a technological concept that shrinks an intractable search problem, and that modular designs make later improvement much faster because each part can be tuned on its own. He then tests systematic methods such as Zwicky's morphological analysis, Boyden's tiling tree and TRIZ, a useful frame for judging which R&D bets, including AI-driven discovery, can actually compress the path to working technology.",
+  "tags": [
+   "innovation",
+   "technology"
+  ],
+  "paywall": false
+ },
+ {
   "title": "Beyond banks: what non-banks do (and don't do) to monetary policy",
   "source": "Bank of England, Bank Underground (Bandera, Bluwstein, Kumhof, Salgado-Moreno, Stevens)",
   "date": "2026-11-26",
@@ -11,7 +54,8 @@
    "non-banks",
    "QE"
   ],
-  "paywall": false
+  "paywall": false,
+  "top": true
  },
  {
   "title": "The Surprising Stability of Hedge Fund Repo Haircuts",
@@ -166,62 +210,6 @@
   "paywall": false
  },
  {
-  "title": "Higher fuel prices seep into core inflation",
-  "source": "Dallas Fed Economics (Chudik, Kilian, Zhou)",
-  "date": "2026-11-19",
-  "min": 5,
-  "url": "https://www.dallasfed.org/research/economics/2026/1119",
-  "why": "Using a structural VAR plus daily-frequency estimators across 149 PCE components, the authors find this year's fuel shock, led by record diesel, added 20 to 60 basis points to 12-month core PCE inflation as of September. If fuel prices simply hold, that contribution fades by about 30 basis points by end-2027, a useful anchor for how much of sticky core is energy pass-through versus something the Fed has to fight.",
-  "tags": [
-   "inflation",
-   "energy",
-   "rates"
-  ],
-  "paywall": false
- },
- {
-  "title": "Anthropic's compute spending is increasing by 4x per year, outpacing OpenAI's 3x",
-  "source": "Epoch AI Data Insight (Josh You)",
-  "date": "2026-11-18",
-  "min": 4,
-  "url": "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth",
-  "why": "Using Anthropic's S-1/A, Epoch shows compute and infrastructure spend rising from $433 million in 2023 to nearly $10 billion in Q3 2026 (about $40 billion annualized), versus roughly 3x a year at OpenAI. It also flags $447.5 billion of contracted compute commitments through 2030, only about another doubling from today's run rate, which suggests the 4x pace has to slow and matters for whoever is financing the capacity.",
-  "tags": [
-   "AI",
-   "compute",
-   "AI credit"
-  ],
-  "paywall": false
- },
- {
-  "title": "Financial Stability Review, November 2026",
-  "source": "European Central Bank (Financial Stability Review)",
-  "date": "2026-11-18",
-  "min": 145,
-  "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-  "why": "The ECB's twice-yearly risk map says AI valuations rest on very ambitious earnings expectations while AI firms keep adding debt and circular financing makes real demand hard to gauge, with banks exposed mainly through their links to non-banks. Skip to Box 3 (debt financing of AI), Box 4 (big tech in the euro bond market), Box 6 (synthetic risk transfers) and Box 7 (hedge funds in sovereign repo) for the parts that matter most to AI credit and positioning; the full report is long.",
-  "tags": [
-   "financial stability",
-   "AI credit",
-   "non-banks"
-  ],
-  "paywall": false
- },
- {
-  "title": "Clouds of Credit: Mapping the Financial Web Behind AI Compute",
-  "source": "NBER Working Paper 36032 (Van Nieuwerburgh, Su)",
-  "date": "2026-11-16",
-  "min": 77,
-  "url": "https://www.nber.org/papers/w36032",
-  "why": "Maps the network of debt, leases and non-recourse project finance behind the AI compute buildout and calibrates a model in which debt funds nearly 60% of the coming expansion and firms overinvest relative to the social optimum. In a low-productivity state losses reach $16.8 trillion with 40% loss-given-default on debt, and contractual spillovers among the key firms account for about 30% of private losses; read the abstract and the network section if short on time.",
-  "tags": [
-   "AI credit",
-   "financial stability",
-   "private credit"
-  ],
-  "paywall": false
- },
- {
   "title": "Explaining the stock market: Why is it still so hard?",
   "source": "VoxEU/CEPR (Bryan Kelly, Yinan Su, Chao Zhang)",
   "date": "2026-11-26",
@@ -233,8 +221,7 @@
    "asset pricing",
    "AI"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "How Hedge Funds Are Navigating Stock Market Volatility",
@@ -248,8 +235,7 @@
    "flows",
    "hedge funds"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Canada's monetary policy framework: A trusted anchor in uncertain waters",
@@ -263,8 +249,7 @@
    "inflation",
    "energy"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Policy driven trade imbalances: The case of sovereign wealth funds",
