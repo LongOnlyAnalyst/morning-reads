@@ -25,7 +25,7 @@
     "AI",
     "compute economics"
    ],
-   "ratedAt": "2026-11-24T14:35:41.218Z",
+   "ratedAt": "2026-11-30T15:37:29.429Z",
    "readAt": "2026-11-02T14:10:21.647Z"
   },
   "https://www.federalreserve.gov/econres/notes/feds-notes/treasury-issuance-and-dealer-balance-sheets-20261030.html": {
@@ -40,7 +40,7 @@
     "Treasuries",
     "repo"
    ],
-   "ratedAt": "2026-11-24T14:35:41.218Z",
+   "ratedAt": "2026-11-30T15:37:29.429Z",
    "readAt": "2026-11-02T14:10:21.653Z"
   },
   "https://www.goldmansachs.com/insights/articles/the-outlook-for-us-housing-in-2027-amid-rising-mortgage-rates": {
@@ -98,7 +98,7 @@
     "AI credit",
     "macro"
    ],
-   "ratedAt": "2026-11-24T14:35:41.218Z",
+   "ratedAt": "2026-11-30T15:37:29.429Z",
    "readAt": "2026-10-30T16:23:00.602Z"
   },
   "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/october-update/": {
@@ -115,7 +115,35 @@
     "earnings"
    ],
    "readAt": "2026-10-29T13:52:35.226Z"
+  },
+  "https://stratechery.com/2026/agentic-commerce-and-cart-construction/": {
+   "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+   "rating": "good",
+   "ratedAt": "2026-11-30T15:26:29.999Z",
+   "read": true,
+   "readAt": "2026-11-30T15:26:31.093Z",
+   "source": "Stratechery (Ben Thompson; free article)",
+   "title": "Agentic Commerce and Cart Construction",
+   "tags": [
+    "AI",
+    "consumer",
+    "advertising"
+   ]
+  },
+  "https://cepr.org/voxeu/columns/birth-and-death-currencies-1850": {
+   "url": "https://cepr.org/voxeu/columns/birth-and-death-currencies-1850",
+   "rating": "good",
+   "ratedAt": "2026-11-30T15:37:23.591Z",
+   "read": true,
+   "readAt": "2026-11-30T15:37:26.416Z",
+   "source": "VoxEU/CEPR (Aldasoro, Frost, Kansal, Schenk; BIS)",
+   "title": "The birth and death of currencies since 1850",
+   "tags": [
+    "currencies",
+    "monetary history",
+    "dollarisation"
+   ]
   }
  },
- "updated": "2026-11-27T11:31:13.689940+00:00"
+ "updated": "2026-12-01T11:30:06.636350+00:00"
 }

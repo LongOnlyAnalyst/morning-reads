@@ -1,5 +1,78 @@
 [
  {
+  "title": "Washington as Shareholder: Evaluating the Performance of Government Equity Investments in the Energy Sector and Beyond",
+  "source": "Columbia CGEP report (Aaron Bartnick)",
+  "date": "2026-11-30",
+  "min": 76,
+  "url": "https://www.energypolicy.columbia.edu/publications/washington-as-shareholder-evaluating-the-performance-of-government-equity-investments-in-the-energy-sector-and-beyond/",
+  "why": "From January 2025 through September 1, 2026 the US government struck 39 equity and quasi-equity deals in 38 companies worth $27.7 billion, and the listed positions are up 271% since just before announcement, 180 points ahead of sector benchmarks, but Intel accounts for essentially all of the excess; ex-Intel they returned 17% against 36% for benchmarks. Bartnick finds the contract terms in the critical-minerals deals (price floors, offtakes) did more than the share ownership itself, which matters for how Congress codifies a de facto sovereign wealth fund and for anyone holding names where Washington is now a shareholder.",
+  "tags": [
+   "industrial policy",
+   "critical minerals",
+   "energy"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Connected Devices and China’s Position in the Software Stack",
+  "source": "Rhodium Group (China practice; prepared for the U.S. Chamber of Commerce)",
+  "date": "2026-11-30",
+  "min": 52,
+  "url": "https://rhg.com/research/connected-devices-and-chinas-position-in-the-software-stack/",
+  "why": "Rhodium maps how Chinese firms are using hardware scale in cars, smart homes and phones to move up into embedded software: Chinese suppliers held about 95% of the global automotive LiDAR market in 2025, China took 37% of global connected-car sales in Q3 2025, and Xiaomi alone had 1.08 billion connected devices. The case that Chinese software will spread in the underlying layers of the stack, even where Western consumer apps stay on top, points to a slow erosion of value share for global software vendors and a new layer of tech dependence for US-China policy.",
+  "tags": [
+   "China",
+   "software",
+   "industrial policy"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Nervous Lenders Are Safe Lenders",
+  "source": "PIIE RealTime Economics (Jason Furman)",
+  "date": "2026-11-28",
+  "min": 14,
+  "url": "https://www.piie.com/blogs/realtime-economics/2026/nervous-lenders-are-safe-lenders",
+  "why": "Furman argues the AI buildout looks more like 2006 homebuilding than the AAA mortgage securities that turned it into a crisis: it is funded mostly by equity, cash flow and long-term debt whose duration roughly matches the assets, so losses would be large but less likely to be amplified. He flags the risk is rising, since the five biggest AI spenders' capex went from about half of operating cash flow in 2024 to 95% over the last four quarters, with borrowing now funding about a third, and lists what to watch: broad IG spreads, bank lending to nonbanks, private-credit redemption gates and short-term funding in data centers.",
+  "tags": [
+   "AI credit",
+   "financial stability",
+   "private credit"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Bagehot, from Lombard to Wall",
+  "source": "The Diff (Byrne Hobart; free issue)",
+  "date": "2026-11-30",
+  "min": 14,
+  "url": "https://www.thediff.co/archive/bagehot-from-lombard-to-wall/",
+  "why": "Hobart traces the lender-of-last-resort idea from the Panic of 1907 and Bagehot's 'lend freely' through central banks buying long-duration debt, and argues that equities now matter enough to employment that policymakers effectively have to think about the S&P. He makes the case that deliberately vague, discretionary rules work better than explicit ones, which is a useful frame for the Fed's reaction function in an AI-driven equity market; the same issue also covers US-China AI supply chains and activist short sellers.",
+  "tags": [
+   "central banks",
+   "financial stability",
+   "equities"
+  ],
+  "paywall": false
+ },
+ {
+  "title": "Hyperscalers’ Financing of the AI Investment Boom",
+  "source": "St. Louis Fed On the Economy (Kozlowski, Sánchez, Sullivan)",
+  "date": "2026-11-19",
+  "min": 6,
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/nov/hyperscalers-financing-ai-investment-boom",
+  "why": "A sources-and-uses breakdown shows data-center builders (Alphabet, Amazon, IBM, Meta, Microsoft, Oracle) now invest about $196 billion a quarter against $198 billion of operating cash flow plus R&D, with net debt issuance up from $3.2 billion to $30.2 billion a quarter and shareholder payouts cut from 27% to 14% of cash flow. Chip makers (Broadcom, Intel, Nvidia) are the mirror image, paying down debt and raising payouts, so the AI credit risk sits with the builders and their access to external financing.",
+  "tags": [
+   "AI credit",
+   "AI capex",
+   "corporate finance"
+  ],
+  "paywall": false
+ },
+ {
   "title": "Gas Market Winter Outlook 2026-27: LNG Market Uncertainty and Lower-Than-Usual European Stocks Underpin Continued Price Volatility",
   "source": "Oxford Institute for Energy Studies, Energy Insight 186 (Farren-Price, Honoré, Sharples)",
   "date": "2026-11-30",
@@ -11,8 +84,7 @@
    "commodities",
    "inflation"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Agentic Commerce and Cart Construction",
@@ -26,8 +98,7 @@
    "consumer",
    "advertising"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "The birth and death of currencies since 1850",
@@ -41,8 +112,7 @@
    "monetary history",
    "dollarisation"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "AI, jobs and prices: what euro area consumers expect",
@@ -69,19 +139,6 @@
    "AI capex",
    "equities",
    "positioning"
-  ],
-  "paywall": false
- },
- {
-  "title": "Wildfires and smoke cloud hospital debt costs, investment",
-  "source": "Dallas Fed Economics (Lopez, Murphy, Tzur-Ilan, Wilkoff)",
-  "date": "2026-11-24",
-  "min": 6,
-  "url": "https://www.dallasfed.org/research/economics/2026/1124",
-  "why": "A one-standard-deviation rise in a county's expected wildfire-smoke exposure lifts healthcare municipal bond spreads by about 12 bp versus other munis, implying roughly $327 million in extra present-value interest, and smoke blown in from other states matters about as much as local fires. The effect is concentrated where hospitals serve many underinsured patients, cuts fixed-asset growth by 2.4 points, and eased after Medicaid expansion, a clean example of climate risk priced into credit with no property damage.",
-  "tags": [
-   "municipal credit",
-   "climate risk"
   ],
   "paywall": false
  },
@@ -114,19 +171,6 @@
   "paywall": false
  },
  {
-  "title": "The Invention Algorithm",
-  "source": "Construction Physics (Brian Potter)",
-  "date": "2026-11-27",
-  "min": 30,
-  "url": "https://www.construction-physics.com/p/the-invention-algorithm",
-  "why": "Drawing on invention histories from the maser to xerography, Potter argues that the first milestone is nearly always a technological concept that shrinks an intractable search problem, and that modular designs make later improvement much faster because each part can be tuned on its own. He then tests systematic methods such as Zwicky's morphological analysis, Boyden's tiling tree and TRIZ, a useful frame for judging which R&D bets, including AI-driven discovery, can actually compress the path to working technology.",
-  "tags": [
-   "innovation",
-   "technology"
-  ],
-  "paywall": false
- },
- {
   "title": "Beyond banks: what non-banks do (and don't do) to monetary policy",
   "source": "Bank of England, Bank Underground (Bandera, Bluwstein, Kumhof, Salgado-Moreno, Stevens)",
   "date": "2026-11-26",
@@ -155,20 +199,6 @@
   "paywall": false
  },
  {
-  "title": "Looking beyond the baseline: how scenario synthesis helps assess risks",
-  "source": "ECB Blog (Bańbura, Giannone, Durero, Sun, Zimic)",
-  "date": "2026-11-24",
-  "min": 9,
-  "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261124~6486644873.en.html",
-  "why": "ECB staff show how they weight narrative scenarios (such as the June 2026 Middle East conflict scenarios) against market option-implied, forecaster, and staff risk distributions, treating the weights as relevance to the risk picture, not as probabilities. The worked example shows market-implied euro area inflation risk is far more dispersed and skewed higher than the Survey of Professional Forecasters, a useful window into how the Governing Council reads tail risk around its baseline.",
-  "tags": [
-   "monetary policy",
-   "inflation",
-   "risk"
-  ],
-  "paywall": false
- },
- {
   "title": "Finding Equilibrium Inside the AI Economy",
   "source": "Net Interest (Marc Rubinstein; paid post, free preview)",
   "date": "2026-11-23",
@@ -182,20 +212,6 @@
   "paywall": true
  },
  {
-  "title": "When the unthinkable happens: perceptions of monetary policy in tail events",
-  "source": "BIS Working Paper 1398 (Baumeister, De Fiore, Xiao)",
-  "date": "2026-11-24",
-  "min": 3,
-  "url": "https://www.bis.org/publications/working-paper-1398-when-unthinkable-happens-perceptions-monetary-policy-tail-events",
-  "why": "The paper shows that after large, rare oil supply shocks, households and firms learning in real time underestimate how hard the central bank responds to inflation, which lifts inflation expectations and produces persistent above-target inflation plus a temporary output overshoot; small shocks barely move beliefs. US nonlinear VAR evidence backs the model, which bears directly on how markets should read a hawkish Fed after this year's Hormuz energy shock.",
-  "tags": [
-   "monetary policy",
-   "inflation",
-   "rates"
-  ],
-  "paywall": false
- },
- {
   "title": "As Corporate Bond Markets Grow, Is Bank Lending Shrinking?",
   "source": "NY Fed Liberty Street Economics (Boyarchenko, Elias)",
   "date": "2026-11-24",
@@ -206,47 +222,6 @@
    "credit",
    "market structure",
    "banks"
-  ],
-  "paywall": false
- },
- {
-  "title": "The Individual Exception",
-  "source": "Stratechery (Ben Thompson; free article)",
-  "date": "2026-11-24",
-  "min": 13,
-  "url": "https://stratechery.com/2026/the-individual-exception/",
-  "why": "Thompson uses Jensen Huang's reinstatement, which added nearly $1 trillion to Nvidia's market cap, to argue that AI is shifting value from managerial bureaucracies to singular individuals, with market cap per employee at the top firms rising steeply since AT&T in the 1950s. It is a framework for why key-person value and headcount deflation may matter more for AI-era valuations than capex totals.",
-  "tags": [
-   "AI",
-   "corporate governance",
-   "valuation"
-  ],
-  "paywall": false
- },
- {
-  "title": "Owning the road, not paying the toll: how Europe can keep the returns from AI",
-  "source": "Bruegel Working Paper 32/2026 (Revoltella, Brasili, Feás)",
-  "date": "2026-11-24",
-  "min": 45,
-  "url": "https://www.bruegel.org/working-paper/owning-road-not-paying-toll-how-europe-can-keep-returns-ai",
-  "why": "Using Eurostat trade data, the paper maps the AI supply chain in four layers and finds the EU's AI-goods trade balance has swung to a €42 billion deficit, with data-centre infrastructure flipping from a €6 billion surplus in 2015 to an €18 billion deficit in 2025. The one bright spot is chipmaking equipment (ASML, Zeiss), where the surplus grew to €27 billion, which frames where European AI rents are likely to accrue.",
-  "tags": [
-   "AI",
-   "trade",
-   "Europe"
-  ],
-  "paywall": false
- },
- {
-  "title": "When Is Monetary Policy Transmission Strongest?",
-  "source": "San Francisco Fed Economic Letter 2026-34 (Rami Najjar, Adam Shapiro)",
-  "date": "2026-11-23",
-  "min": 8,
-  "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2026/11/when-is-monetary-policy-transmission-strongest/",
-  "why": "Using high-frequency FOMC surprises, the authors find that policy shocks pass through to longer-horizon Treasury forward rates mainly when inflation is demand-driven, consistent with the Fed responding about four times more to demand than supply inflation. With supply-driven pressures back, Fed surprises should move the long end less than in past cycles.",
-  "tags": [
-   "rates",
-   "monetary policy"
   ],
   "paywall": false
  },
@@ -275,20 +250,6 @@
    "market structure",
    "asset pricing",
    "AI"
-  ],
-  "paywall": false
- },
- {
-  "title": "How Hedge Funds Are Navigating Stock Market Volatility",
-  "source": "Goldman Sachs, The Markets (Vincent Lin, Prime Insights and Analytics)",
-  "date": "2026-11-25",
-  "min": 10,
-  "url": "https://www.goldmansachs.com/insights/the-markets/how-hedge-funds-are-navigating-stock-market-volatility",
-  "why": "Goldman prime book data show five straight weeks of hedge fund degrossing, then a shift to adding hedges last week, with ETF shorts up about 19 percentage points, the third-largest weekly increase in a decade; fast money (hedge funds, CTAs) sits near multi-year-low positioning while ETFs and mutual funds took in about $150 billion during the drawdown. Fundamental long/short funds are still up about 7% after peaking near 17% at midyear, and the desk reads the market as \"buyers live higher\" into year-end; the closing trade ideas are opinion, the flow numbers are the reason to read it.",
-  "tags": [
-   "positioning",
-   "flows",
-   "hedge funds"
   ],
   "paywall": false
  },
