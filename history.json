@@ -1021,7 +1021,7 @@
   "source": "Net Interest (Marc Rubinstein; paid post, free preview)",
   "date": "2026-11-23",
   "listedOn": "2026-11-26",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-38",
@@ -1061,7 +1061,7 @@
   "source": "PIIE RealTime Economics (Joseph E. Gagnon, Nishtha Agrawal)",
   "date": "2026-11-24",
   "listedOn": "2026-11-27",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.nber.org/papers/w36038",
@@ -1069,7 +1069,7 @@
   "source": "NBER Working Paper 36038 (Cong, Liao, Prasad, Zhang)",
   "date": "2026-11-23",
   "listedOn": "2026-11-27",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
@@ -1125,7 +1125,7 @@
   "source": "ECB Blog (Consumer Expectations Survey)",
   "date": "2026-11-27",
   "listedOn": "2026-11-30",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.man.com/insights/views-from-the-floor-2026-24-Nov",
@@ -1133,7 +1133,7 @@
   "source": "Man Group, Views from the Floor (Dan Taylor)",
   "date": "2026-11-24",
   "listedOn": "2026-11-30",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.dallasfed.org/research/economics/2026/1124",
@@ -1149,7 +1149,7 @@
   "source": "Columbia CGEP report (Aaron Bartnick)",
   "date": "2026-11-30",
   "listedOn": "2026-12-01",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://rhg.com/research/connected-devices-and-chinas-position-in-the-software-stack/",
@@ -1157,7 +1157,7 @@
   "source": "Rhodium Group (China practice; prepared for the U.S. Chamber of Commerce)",
   "date": "2026-11-30",
   "listedOn": "2026-12-01",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/nervous-lenders-are-safe-lenders",
@@ -1165,7 +1165,7 @@
   "source": "PIIE RealTime Economics (Jason Furman)",
   "date": "2026-11-28",
   "listedOn": "2026-12-01",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.thediff.co/archive/bagehot-from-lombard-to-wall/",
@@ -1181,6 +1181,46 @@
   "source": "St. Louis Fed On the Economy (Kozlowski, Sánchez, Sullivan)",
   "date": "2026-11-19",
   "listedOn": "2026-12-01",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.man.com/insights/views-from-the-floor-2026-1-Dec",
+  "title": "Is a Confused Market at Risk of Mispricing Commodities?",
+  "source": "Man Group, Views from the Floor (Albert Chu, Nick Wilcox)",
+  "date": "2026-12-01",
+  "listedOn": "2026-12-02",
+  "status": "top"
+ },
+ {
+  "url": "https://www.dallasfed.org/research/surveys/tbos/2026/2611q",
+  "title": "Special Questions: More than 15 percent of Texas businesses surveyed involved in data center development",
+  "source": "Dallas Fed, Texas Business Outlook Surveys",
+  "date": "2026-11-30",
+  "listedOn": "2026-12-02",
+  "status": "top"
+ },
+ {
+  "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
+  "title": "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks",
+  "source": "BIS Working Paper 1401 (Álvarez, Zelpo)",
+  "date": "2026-11-30",
+  "listedOn": "2026-12-02",
+  "status": "top"
+ },
+ {
+  "url": "https://www.brookings.edu/articles/strengthening-the-resilience-and-liquidity-of-the-us-treasury-market/",
+  "title": "Strengthening the resilience and liquidity of the US Treasury market",
+  "source": "Brookings Hutchins Center (Jack Spira, Nellie Liang)",
+  "date": "2026-11-25",
+  "listedOn": "2026-12-02",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.bostonfed.org/publications/current-policy-perspectives/2026/market-power-tech-change-post-pandemic-labor-share-decline.aspx",
+  "title": "Market Power, Technological Change, and the Post-pandemic Labor Share Decline",
+  "source": "Boston Fed Current Policy Perspectives (Vaishali Garga, Giovanni Olivei)",
+  "date": "2026-11-24",
+  "listedOn": "2026-12-02",
   "status": "listed"
  }
 ]

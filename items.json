@@ -11,8 +11,7 @@
    "critical minerals",
    "energy"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Connected Devices and China’s Position in the Software Stack",
@@ -26,8 +25,7 @@
    "software",
    "industrial policy"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Nervous Lenders Are Safe Lenders",
@@ -41,8 +39,7 @@
    "financial stability",
    "private credit"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Bagehot, from Lombard to Wall",
@@ -115,34 +112,6 @@
   "paywall": false
  },
  {
-  "title": "AI, jobs and prices: what euro area consumers expect",
-  "source": "ECB Blog (Consumer Expectations Survey)",
-  "date": "2026-11-27",
-  "min": 8,
-  "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
-  "why": "ECB survey data show employed euro area consumers now expect 46% of workers in their sector to use AI within five years, up from 34% a year earlier, and they see AI as more likely to raise job-loss risk and prices over the next year than to raise household income. Because spending and saving respond to these expectations before productivity gains arrive, the post flags an early channel from AI to demand and inflation, along with strong support for regulation that tracks perceived job risk.",
-  "tags": [
-   "AI",
-   "inflation expectations",
-   "labor"
-  ],
-  "paywall": false
- },
- {
-  "title": "AI Unravelling or Just an Overdue Shakeout?",
-  "source": "Man Group, Views from the Floor (Dan Taylor)",
-  "date": "2026-11-24",
-  "min": 10,
-  "url": "https://www.man.com/insights/views-from-the-floor-2026-24-Nov",
-  "why": "Man's systematic equities CIO notes that heavy AI spenders and chipmakers fell 25-45% from the June SpaceX-IPO peak while Apple rose about 20%, and that hyperscaler capex was on track to push the group into negative free cash flow for 2026-27, with semis still at roughly double historical valuation multiples. The core tension he lays out is that megacaps need spending discipline to rebound while Nvidia needs them to keep spending, which is why he expects the AI trade to fragment rather than move as one block.",
-  "tags": [
-   "AI capex",
-   "equities",
-   "positioning"
-  ],
-  "paywall": false
- },
- {
   "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
   "source": "SemiAnalysis (Kimbo Chen et al.; paid post, substantive free section)",
   "date": "2026-11-27",
@@ -199,19 +168,6 @@
   "paywall": false
  },
  {
-  "title": "Finding Equilibrium Inside the AI Economy",
-  "source": "Net Interest (Marc Rubinstein; paid post, free preview)",
-  "date": "2026-11-23",
-  "min": 10,
-  "url": "https://www.netinterest.co/p/supply-and-demand",
-  "why": "From the TomorrowX conference, Rubinstein sets enterprise AI usage claims against Ramp data showing token volume up 27% in four weeks but spending up only 8%, and estimates the US data center buildout (about $9 trillion through 2032) needs roughly $2.7 to $3.5 trillion of annual revenue versus about $108 billion annualized at Anthropic and OpenAI. The paid section argues that lenders rather than demand are now setting the pace of the buildout; the free preview carries the core numbers.",
-  "tags": [
-   "AI credit",
-   "AI capex"
-  ],
-  "paywall": true
- },
- {
   "title": "As Corporate Bond Markets Grow, Is Bank Lending Shrinking?",
   "source": "NY Fed Liberty Street Economics (Boyarchenko, Elias)",
   "date": "2026-11-24",
@@ -254,30 +210,75 @@
   "paywall": false
  },
  {
-  "title": "Policy driven trade imbalances: The case of sovereign wealth funds",
-  "source": "PIIE RealTime Economics (Joseph E. Gagnon, Nishtha Agrawal)",
-  "date": "2026-11-24",
-  "min": 3,
-  "url": "https://www.piie.com/blogs/realtime-economics/2026/policy-driven-trade-imbalances-case-sovereign-wealth-funds",
-  "why": "Their estimates say each $1 of fiscal surplus raises the trade balance by about $0.30 and each $1 of official foreign-asset purchases by about $0.50, or $0.80 or more when combined. Across 12 major oil exporters, persistent surpluses show up only where governments park oil revenue abroad through sovereign wealth funds (Norway, Kuwait, Saudi Arabia), which makes official flows, not commodity luck, the variable to watch for global imbalances.",
+  "title": "Is a Confused Market at Risk of Mispricing Commodities?",
+  "source": "Man Group, Views from the Floor (Albert Chu, Nick Wilcox)",
+  "date": "2026-12-01",
+  "min": 7,
+  "url": "https://www.man.com/insights/views-from-the-floor-2026-1-Dec",
+  "why": "Man argues oil, gold and copper have been trading on AI sentiment and macro jitters rather than physical balances: more than 80% of disrupted Gulf crude is now leaving by alternative routes, seaborne crude in transit is at a decade-plus high, and global oil demand growth has turned negative while GDP holds up. It also notes AI data centres are under 1% of copper demand even as copper trades in lockstep with tech, which frames where commodity prices could decouple once forced selling fades.",
   "tags": [
-   "trade",
-   "macro",
-   "capital flows"
+   "commodities",
+   "positioning",
+   "macro"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Special Questions: More than 15 percent of Texas businesses surveyed involved in data center development",
+  "source": "Dallas Fed, Texas Business Outlook Surveys",
+  "date": "2026-11-30",
+  "min": 14,
+  "url": "https://www.dallasfed.org/research/surveys/tbos/2026/2611q",
+  "why": "In a November 16 to 24 survey of 287 Texas executives, 16% said they are directly involved in building, equipping or running data centers, and among the rest 18% report positive spillovers versus about 6% negative, with input-cost pressure, supply-chain strain and wage pressure the main complaints. More than 40% expect a net boost over the next 12 months, while some comments flag stalled projects and data center debt already trading at a discount, a ground-level read on how far the AI capex cycle reaches into the real economy.",
+  "tags": [
+   "AI capex",
+   "data centers",
+   "regional economy"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks",
+  "source": "BIS Working Paper 1401 (Álvarez, Zelpo)",
+  "date": "2026-11-30",
+  "min": 102,
+  "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
+  "why": "Across 56 economies from 2007 to 2025, a one-standard-deviation Chinese demand shock lifts cumulative foreign headline inflation by 0.28 points after a year and 0.36 after two, mostly through energy and food, while adverse Chinese supply shocks have no measurable average effect on foreign inflation. Chinese shocks explain about half of the weak foreign headline inflation in the 2014 to 2016 slowdown, so the useful question for global inflation is what China is buying, not how much it is exporting.",
+  "tags": [
+   "inflation",
+   "China",
+   "commodities"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Strengthening the resilience and liquidity of the US Treasury market",
+  "source": "Brookings Hutchins Center (Jack Spira, Nellie Liang)",
+  "date": "2026-11-25",
+  "min": 7,
+  "url": "https://www.brookings.edu/articles/strengthening-the-resilience-and-liquidity-of-the-us-treasury-market/",
+  "why": "A summary of the November 17 Hutchins event where Cleveland Fed President Beth Hammack laid out principles for Fed intervention in the $32 trillion Treasury market: a high bar (April 2025 was \"strained but functioning\"), standing repo first and offered all day, and market-functioning purchases reported as a separate balance-sheet line. She also floated running reserves slightly below banks' needs so daily repo use erases stigma and makes leveraged basis traders less sure of a backstop, which bears directly on funding markets and Treasury liquidity.",
+  "tags": [
+   "market structure",
+   "Treasuries",
+   "repo"
   ],
   "paywall": false
  },
  {
-  "title": "Five Facts About Stablecoins",
-  "source": "NBER Working Paper 36038 (Cong, Liao, Prasad, Zhang)",
-  "date": "2026-11-23",
-  "min": 145,
-  "url": "https://www.nber.org/papers/w36038",
-  "why": "Wallet-level blockchain data for 2020 to 2025 show stablecoins working as a transaction currency, with on-chain volume above Bitcoin, rising velocity and a shift toward small transfers, plus falling wallet access costs since 2023 and growing use as the settlement asset of on-chain credit that seems to reallocate rather than destroy credit. Smart contracts touch about a third of Ethereum stablecoin transactions and over two thirds of volume; note that co-author Gordon Liao is Circle's chief economist, and the abstract plus the five fact sections are the efficient read.",
+  "title": "Market Power, Technological Change, and the Post-pandemic Labor Share Decline",
+  "source": "Boston Fed Current Policy Perspectives (Vaishali Garga, Giovanni Olivei)",
+  "date": "2026-11-24",
+  "min": 15,
+  "url": "https://www.bostonfed.org/publications/current-policy-perspectives/2026/market-power-tech-change-post-pandemic-labor-share-decline.aspx",
+  "why": "The nonfarm labor share has been falling again since the pandemic, and using cross-industry relationships between labor share, prices and productivity the authors find technological change explains part of the decline while evidence for a pure rise in market power is limited. That matters for the margin debate: if the shift reflects productivity gains from new technology rather than pricing power, elevated profit shares look less inflationary and more durable.",
   "tags": [
-   "stablecoins",
-   "market structure",
-   "payments"
+   "labor share",
+   "margins",
+   "productivity"
   ],
   "paywall": false
  }
