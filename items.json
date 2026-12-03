@@ -56,20 +56,6 @@
   "paywall": false
  },
  {
-  "title": "Hyperscalers’ Financing of the AI Investment Boom",
-  "source": "St. Louis Fed On the Economy (Kozlowski, Sánchez, Sullivan)",
-  "date": "2026-11-19",
-  "min": 6,
-  "url": "https://www.stlouisfed.org/on-the-economy/2026/nov/hyperscalers-financing-ai-investment-boom",
-  "why": "A sources-and-uses breakdown shows data-center builders (Alphabet, Amazon, IBM, Meta, Microsoft, Oracle) now invest about $196 billion a quarter against $198 billion of operating cash flow plus R&D, with net debt issuance up from $3.2 billion to $30.2 billion a quarter and shareholder payouts cut from 27% to 14% of cash flow. Chip makers (Broadcom, Intel, Nvidia) are the mirror image, paying down debt and raising payouts, so the AI credit risk sits with the builders and their access to external financing.",
-  "tags": [
-   "AI credit",
-   "AI capex",
-   "corporate finance"
-  ],
-  "paywall": false
- },
- {
   "title": "Gas Market Winter Outlook 2026-27: LNG Market Uncertainty and Lower-Than-Usual European Stocks Underpin Continued Price Volatility",
   "source": "Oxford Institute for Energy Studies, Energy Insight 186 (Farren-Price, Honoré, Sharples)",
   "date": "2026-11-30",
@@ -182,20 +168,6 @@
   "paywall": false
  },
  {
-  "title": "From Agentic to Agency Risks",
-  "source": "Citadel Securities Some Macro Thoughts (Nohshad Shah)",
-  "date": "2026-11-21",
-  "min": 6,
-  "url": "https://www.citadelsecurities.com/news-and-insights/macro-thoughts/from-agentic-to-agency-risks/",
-  "why": "Shah argues the US is entering a less forgiving phase as fiscal support fades and the Fed leans toward hikes, and uses Ramp data (token spend down 6.3% from its peak while token prices fell 21% in six weeks, with 1% of businesses making up 80% of OpenAI/Anthropic spend) to question AI revenue extrapolation. He adds that political and cyber risk to AI is underpriced and stays defensive on the AI complex, expecting a flatter curve and more pressure on risk assets.",
-  "tags": [
-   "AI",
-   "macro",
-   "positioning"
-  ],
-  "paywall": false
- },
- {
   "title": "Explaining the stock market: Why is it still so hard?",
   "source": "VoxEU/CEPR (Bryan Kelly, Yinan Su, Chao Zhang)",
   "date": "2026-11-26",
@@ -221,8 +193,7 @@
    "positioning",
    "macro"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Special Questions: More than 15 percent of Texas businesses surveyed involved in data center development",
@@ -236,8 +207,7 @@
    "data centers",
    "regional economy"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks",
@@ -251,8 +221,7 @@
    "China",
    "commodities"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Strengthening the resilience and liquidity of the US Treasury market",
@@ -269,16 +238,88 @@
   "paywall": false
  },
  {
-  "title": "Market Power, Technological Change, and the Post-pandemic Labor Share Decline",
-  "source": "Boston Fed Current Policy Perspectives (Vaishali Garga, Giovanni Olivei)",
-  "date": "2026-11-24",
-  "min": 15,
-  "url": "https://www.bostonfed.org/publications/current-policy-perspectives/2026/market-power-tech-change-post-pandemic-labor-share-decline.aspx",
-  "why": "The nonfarm labor share has been falling again since the pandemic, and using cross-industry relationships between labor share, prices and productivity the authors find technological change explains part of the decline while evidence for a pure rise in market power is limited. That matters for the margin debate: if the shift reflects productivity gains from new technology rather than pricing power, elevated profit shares look less inflationary and more durable.",
+  "title": "December: Technicals are Healing",
+  "source": "Citadel Securities, Global Market Intelligence (Scott Rubner)",
+  "date": "2026-12-02",
+  "min": 14,
+  "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/",
+  "why": "After November's tech unwind, Rubner's models show CTAs covered about $18.1 billion from the November 20 lows yet still sit at -2.9σ, dealers flipped back to long gamma, and 10% vol-target funds hold only 35% equity exposure, while retail bought $20.3 billion on Citadel's platform (plus a record $38 billion in ETFs) and buyback authorizations hit a record $1.65 trillion. With implied vol now at its widest discount to realized since April 2025, the mechanical re-leveraging as November's swings roll out of risk windows is the main year-end tailwind to watch.",
   "tags": [
-   "labor share",
-   "margins",
-   "productivity"
+   "positioning",
+   "flows",
+   "volatility"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "How elastic is the gilt market? Estimating the price-sensitivity of gilt market investors",
+  "source": "Bank of England, Bank Underground (Olga Turko, Andrew Preston)",
+  "date": "2026-12-03",
+  "min": 9,
+  "url": "https://bankunderground.co.uk/2026/12/03/how-elastic-is-the-gilt-market-estimating-the-price-sensitivity-of-gilt-market-investors/",
+  "why": "Using a granular instrumental variable on ONS and MiFID II trade data, the authors find that sales equal to 1% of gilt supply lift the 10-year yield about 3.2 basis points, but rolling estimates show demand has become roughly two thirds less price-elastic since the 1990s, so the same sale now moves yields more. Retail, asset managers and hedge funds are the elastic marginal buyers while foreign official holders barely respond, which matters for how record issuance and a shifting investor base feed into term premia and stress episodes.",
+  "tags": [
+   "rates",
+   "market structure",
+   "sovereign debt"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "The shrinking perimeter: does the countercyclical capital buffer push credit to non-banks?",
+  "source": "ESRB Working Paper No. 156 (Paweł Fiedor)",
+  "date": "2026-12-01",
+  "min": 85,
+  "url": "https://www.esrb.europa.eu/pub/pdf/wp/esrb.wp156.en.pdf",
+  "why": "Banks' share of credit to euro area firms has fallen from 76% in 2003 to 61% in 2026, and across 26 European countries the paper finds that buffer hikes made in reaction to booms are followed by non-bank credit outgrowing bank credit by about nine percentage points per point of buffer, while pre-announced framework increases cause no shift. It is hard evidence on the bank-to-private-credit migration: leakage comes from tightening late in a credit boom, not from the capital rule itself.",
+  "tags": [
+   "private credit",
+   "macroprudential",
+   "banks"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Foreign demand for stablecoins and the US dollar",
+  "source": "BIS Bulletin No 141 (Rashad Ahmed, Iñaki Aldasoro)",
+  "date": "2026-12-03",
+  "min": 13,
+  "url": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
+  "why": "Two thirds to three quarters of the roughly $300 billion dollar-stablecoin stock is held abroad, mostly in emerging economies, and a $3.5 billion five-day inflow lowers the three-month bill yield by nearly 4 basis points and lifts the dollar about 0.3% within 10 days. The effects fade within weeks, but the response looks like a foreign capital inflow, a useful frame for bill demand and for currency substitution in EM.",
+  "tags": [
+   "stablecoins",
+   "T-bills",
+   "dollar"
+  ],
+  "paywall": false
+ },
+ {
+  "title": "Information in (and not in) interest rate surveys",
+  "source": "Banque de France Working Paper 1070 (Laura Coroneo, Adam Golinski)",
+  "date": "2026-11-27",
+  "min": 3,
+  "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/information-and-not-interest-rate-surveys",
+  "why": "A joint shadow-rate term structure model on US yields and Blue Chip surveys from 1987 to 2024 finds forecasters systematically misjudge both the policy reaction function and factor dynamics, so survey-implied 10-year term premia run on average 1.2 percentage points below bond-price measures, at times by more than 2. With long yields back above 5%, it is a reminder that 'term premium' depends on which decomposition you use, and that surveys gauge perceived risk compensation but make worse forecasts.",
+  "tags": [
+   "rates",
+   "term premium"
+  ],
+  "paywall": false
+ },
+ {
+  "title": "How to ensure European energy security beyond the current crisis",
+  "source": "Bruegel Policy Brief 24/2026 (Henderson, Keliauskaitė, Zachmann)",
+  "date": "2026-12-02",
+  "min": 34,
+  "url": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis",
+  "why": "Coming out of the oil and gas disruptions, Bruegel argues that EU energy security should rest on markets backed by pre-committed rules and a three-level EU alarm system, with any national 'security remits' kept outside the common market so they do not crowd out clean investment. It sets out the trade-offs between resilience, affordability and fossil lock-in that will drive EU storage, LNG contracting and grid spending decisions.",
+  "tags": [
+   "energy",
+   "Europe",
+   "policy"
   ],
   "paywall": false
  }

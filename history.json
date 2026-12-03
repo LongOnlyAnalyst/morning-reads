@@ -989,7 +989,7 @@
   "source": "Citadel Securities Some Macro Thoughts (Nohshad Shah)",
   "date": "2026-11-21",
   "listedOn": "2026-11-25",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://bankunderground.co.uk/2026/11/26/beyond-banks-what-non-banks-do-and-dont-do-to-monetary-policy/",
@@ -1181,7 +1181,7 @@
   "source": "St. Louis Fed On the Economy (Kozlowski, Sánchez, Sullivan)",
   "date": "2026-11-19",
   "listedOn": "2026-12-01",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.man.com/insights/views-from-the-floor-2026-1-Dec",
@@ -1189,7 +1189,7 @@
   "source": "Man Group, Views from the Floor (Albert Chu, Nick Wilcox)",
   "date": "2026-12-01",
   "listedOn": "2026-12-02",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.dallasfed.org/research/surveys/tbos/2026/2611q",
@@ -1197,7 +1197,7 @@
   "source": "Dallas Fed, Texas Business Outlook Surveys",
   "date": "2026-11-30",
   "listedOn": "2026-12-02",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
@@ -1205,7 +1205,7 @@
   "source": "BIS Working Paper 1401 (Álvarez, Zelpo)",
   "date": "2026-11-30",
   "listedOn": "2026-12-02",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.brookings.edu/articles/strengthening-the-resilience-and-liquidity-of-the-us-treasury-market/",
@@ -1221,6 +1221,54 @@
   "source": "Boston Fed Current Policy Perspectives (Vaishali Garga, Giovanni Olivei)",
   "date": "2026-11-24",
   "listedOn": "2026-12-02",
+  "status": "expired"
+ },
+ {
+  "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/",
+  "title": "December: Technicals are Healing",
+  "source": "Citadel Securities, Global Market Intelligence (Scott Rubner)",
+  "date": "2026-12-02",
+  "listedOn": "2026-12-03",
+  "status": "top"
+ },
+ {
+  "url": "https://bankunderground.co.uk/2026/12/03/how-elastic-is-the-gilt-market-estimating-the-price-sensitivity-of-gilt-market-investors/",
+  "title": "How elastic is the gilt market? Estimating the price-sensitivity of gilt market investors",
+  "source": "Bank of England, Bank Underground (Olga Turko, Andrew Preston)",
+  "date": "2026-12-03",
+  "listedOn": "2026-12-03",
+  "status": "top"
+ },
+ {
+  "url": "https://www.esrb.europa.eu/pub/pdf/wp/esrb.wp156.en.pdf",
+  "title": "The shrinking perimeter: does the countercyclical capital buffer push credit to non-banks?",
+  "source": "ESRB Working Paper No. 156 (Paweł Fiedor)",
+  "date": "2026-12-01",
+  "listedOn": "2026-12-03",
+  "status": "top"
+ },
+ {
+  "url": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
+  "title": "Foreign demand for stablecoins and the US dollar",
+  "source": "BIS Bulletin No 141 (Rashad Ahmed, Iñaki Aldasoro)",
+  "date": "2026-12-03",
+  "listedOn": "2026-12-03",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/information-and-not-interest-rate-surveys",
+  "title": "Information in (and not in) interest rate surveys",
+  "source": "Banque de France Working Paper 1070 (Laura Coroneo, Adam Golinski)",
+  "date": "2026-11-27",
+  "listedOn": "2026-12-03",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis",
+  "title": "How to ensure European energy security beyond the current crisis",
+  "source": "Bruegel Policy Brief 24/2026 (Henderson, Keliauskaitė, Zachmann)",
+  "date": "2026-12-02",
+  "listedOn": "2026-12-03",
   "status": "listed"
  }
 ]
