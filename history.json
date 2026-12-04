@@ -973,7 +973,7 @@
   "source": "NY Fed Liberty Street Economics (Boyarchenko, Elias)",
   "date": "2026-11-24",
   "listedOn": "2026-11-25",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/why-has-global-trade-remained-resilient-despite-high-trade-policy-uncertainty-20261124.html",
@@ -1085,7 +1085,7 @@
   "source": "BIS Working Paper 1400 (Casanova, Cerutti, Pradhan)",
   "date": "2026-11-27",
   "listedOn": "2026-11-29",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.construction-physics.com/p/the-invention-algorithm",
@@ -1109,7 +1109,7 @@
   "source": "Stratechery (Ben Thompson; free article)",
   "date": "2026-11-30",
   "listedOn": "2026-11-30",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://cepr.org/voxeu/columns/birth-and-death-currencies-1850",
@@ -1117,7 +1117,7 @@
   "source": "VoxEU/CEPR (Aldasoro, Frost, Kansal, Schenk; BIS)",
   "date": "2026-11-30",
   "listedOn": "2026-11-30",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
@@ -1229,7 +1229,7 @@
   "source": "Citadel Securities, Global Market Intelligence (Scott Rubner)",
   "date": "2026-12-02",
   "listedOn": "2026-12-03",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://bankunderground.co.uk/2026/12/03/how-elastic-is-the-gilt-market-estimating-the-price-sensitivity-of-gilt-market-investors/",
@@ -1237,7 +1237,7 @@
   "source": "Bank of England, Bank Underground (Olga Turko, Andrew Preston)",
   "date": "2026-12-03",
   "listedOn": "2026-12-03",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.esrb.europa.eu/pub/pdf/wp/esrb.wp156.en.pdf",
@@ -1245,7 +1245,7 @@
   "source": "ESRB Working Paper No. 156 (Paweł Fiedor)",
   "date": "2026-12-01",
   "listedOn": "2026-12-03",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
@@ -1269,6 +1269,38 @@
   "source": "Bruegel Policy Brief 24/2026 (Henderson, Keliauskaitė, Zachmann)",
   "date": "2026-12-02",
   "listedOn": "2026-12-03",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
+  "title": "AI firms’ FX borrowing",
+  "source": "BIS Bulletin No 142 (Adam Cap, Sebastian Doerr, Kumar Rishabh)",
+  "date": "2026-12-04",
+  "listedOn": "2026-12-04",
+  "status": "top"
+ },
+ {
+  "url": "https://www.bruegel.org/analysis/eurosystem-losses-interest-payments-banks-and-what-do-about-them",
+  "title": "Eurosystem losses on interest payments to banks and what to do about them",
+  "source": "Bruegel Analysis 40/2026 (Uuriintuya Batsaikhan)",
+  "date": "2026-12-03",
+  "listedOn": "2026-12-04",
+  "status": "top"
+ },
+ {
+  "url": "https://www.gmo.com/americas/research-library/what-can-ai-tell-us-about-central-bank-policy/",
+  "title": "What Can AI Tell Us About Central Bank Policy?",
+  "source": "GMO White Paper (Martin Emery)",
+  "date": "2026-12-02",
+  "listedOn": "2026-12-04",
+  "status": "top"
+ },
+ {
+  "url": "https://www.piie.com/blogs/realtime-economics/2026/what-pushes-back-if-ai-busts",
+  "title": "What Pushes Back If AI Busts",
+  "source": "PIIE RealTime Economics (Jason Furman)",
+  "date": "2026-11-30",
+  "listedOn": "2026-12-04",
   "status": "listed"
  }
 ]

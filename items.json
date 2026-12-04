@@ -1,5 +1,50 @@
 [
  {
+  "title": "AI firms’ FX borrowing",
+  "source": "BIS Bulletin No 142 (Adam Cap, Sebastian Doerr, Kumar Rishabh)",
+  "date": "2026-12-04",
+  "min": 14,
+  "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
+  "why": "AI firms' bond issuance rose more than sixfold from the first half of 2024 to the first half of 2026 (USD 48 billion to USD 300 billion), with FX issuance near USD 90 billion; US AI firms' FX share went from zero to 26%, with euro issuance reaching about USD 34 billion, while smaller firms borrow through dollar loans. On current capex plans, AI issuance could equal 7–13% of outstanding euro corporate bonds and 33–56% of Swiss franc ones, and CDS spreads have widened more for AI firms with more FX debt, so this is a crowding-out and refinancing risk to watch outside the dollar market.",
+  "tags": [
+   "AI credit",
+   "credit markets",
+   "currencies"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Eurosystem losses on interest payments to banks and what to do about them",
+  "source": "Bruegel Analysis 40/2026 (Uuriintuya Batsaikhan)",
+  "date": "2026-12-03",
+  "min": 10,
+  "url": "https://www.bruegel.org/analysis/eurosystem-losses-interest-payments-banks-and-what-do-about-them",
+  "why": "At a 2.5% deposit rate on about €2.1 trillion of excess reserves, the Eurosystem pays banks roughly €53 billion a year (Bundesbank €17.1 billion, Banque de France €12.6 billion) against QE bonds yielding well under 1%, and the Bundesbank and National Bank of Belgium have already used up their capital and provisions. Doubling unremunerated minimum reserves would save only about €4.3 billion a year, so the piece lays out why tiering or fees on excess reserves, which would come out of bank income, are the options that would actually matter.",
+  "tags": [
+   "central banks",
+   "banks",
+   "rates"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "What Can AI Tell Us About Central Bank Policy?",
+  "source": "GMO White Paper (Martin Emery)",
+  "date": "2026-12-02",
+  "min": 18,
+  "url": "https://www.gmo.com/americas/research-library/what-can-ai-tell-us-about-central-bank-policy/",
+  "why": "GMO had LLMs score the tone of more than 3,500 G10 governor speeches since the early 2000s and found a modest but consistent signal for 3-month changes in 1–3 year yields, with a cheap mid-tier model doing about as well as flagship ones. Recent yield momentum was still the strongest single predictor and a keyword count nearly matched the LLMs, but the LLM scores correlate only about 0.18 with momentum, which makes them a complement rather than a replacement, and the authors flag training-data overlap as a backtest caveat.",
+  "tags": [
+   "AI",
+   "rates",
+   "central banks"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
   "title": "Washington as Shareholder: Evaluating the Performance of Government Equity Investments in the Energy Sector and Beyond",
   "source": "Columbia CGEP report (Aaron Bartnick)",
   "date": "2026-11-30",
@@ -70,34 +115,6 @@
   "paywall": false
  },
  {
-  "title": "Agentic Commerce and Cart Construction",
-  "source": "Stratechery (Ben Thompson; free article)",
-  "date": "2026-11-30",
-  "min": 17,
-  "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
-  "why": "Starting from Stripe data showing Black Friday agentic spend nearly doubled week over week, Thompson argues the usual definitions of agentic commerce miss the point: the valuable step is the agent turning a vague goal into a full multi-supplier cart, even when the human clicks buy, so the transaction counts understate what is happening. He then works through who captures the value, arguing Meta's ad engine is best placed to monetize what agents learn about users while lean-forward AI products will struggle with ads.",
-  "tags": [
-   "AI",
-   "consumer",
-   "advertising"
-  ],
-  "paywall": false
- },
- {
-  "title": "The birth and death of currencies since 1850",
-  "source": "VoxEU/CEPR (Aldasoro, Frost, Kansal, Schenk; BIS)",
-  "date": "2026-11-30",
-  "min": 7,
-  "url": "https://cepr.org/voxeu/columns/birth-and-death-currencies-1850",
-  "why": "A new BIS database of 568 state-issued currencies since 1850 finds about 70% have been discontinued, the median lifespan is 33 years, and of 75 currencies created to escape inflation, 33 later died of inflation themselves; the count of currencies peaked at 192 in 1994 and is now 163, mostly because of the euro. The takeaway for the dollarisation, stablecoin and digital-money debates is that a new currency does not buy credibility, and durable exits came only from stabilising at home or giving up the national currency entirely.",
-  "tags": [
-   "currencies",
-   "monetary history",
-   "dollarisation"
-  ],
-  "paywall": false
- },
- {
   "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
   "source": "SemiAnalysis (Kimbo Chen et al.; paid post, substantive free section)",
   "date": "2026-11-27",
@@ -110,20 +127,6 @@
    "inference economics"
   ],
   "paywall": true
- },
- {
-  "title": "Banking across borders: where to lend from differs by sector",
-  "source": "BIS Working Paper 1400 (Casanova, Cerutti, Pradhan)",
-  "date": "2026-11-27",
-  "min": 3,
-  "url": "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector",
-  "why": "Using confidential BIS locational banking data by bank nationality, booking location and borrower country, the authors show cross-border bank lending to non-bank financial institutions has grown since 2022 to levels comparable with lending to non-financial firms, concentrated in advanced economies and offshore centres. Banks book non-financial loans close to borrowers because of information frictions, while NBFI lending follows looser patterns, which matters for tracing where bank-to-NBFI exposures actually sit.",
-  "tags": [
-   "non-banks",
-   "global banking",
-   "financial stability"
-  ],
-  "paywall": false
  },
  {
   "title": "Beyond banks: what non-banks do (and don't do) to monetary policy",
@@ -150,20 +153,6 @@
    "market structure",
    "repo",
    "hedge funds"
-  ],
-  "paywall": false
- },
- {
-  "title": "As Corporate Bond Markets Grow, Is Bank Lending Shrinking?",
-  "source": "NY Fed Liberty Street Economics (Boyarchenko, Elias)",
-  "date": "2026-11-24",
-  "min": 9,
-  "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/",
-  "why": "Boyarchenko and Elias split corporate bond market growth into firms borrowing more overall versus shifting from banks to bonds, finding that 1996-2019 US growth was mostly credit deepening (total nonfinancial corporate credit rose from 41% to 52% of GDP while the bond share only went from 57% to 63%), unlike in other advanced economies. The distinction tells you whether bond-market or bank lending conditions now govern corporate funding, which matters as private credit and bank pullback reshape the credit mix.",
-  "tags": [
-   "credit",
-   "market structure",
-   "banks"
   ],
   "paywall": false
  },
@@ -249,8 +238,7 @@
    "flows",
    "volatility"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "How elastic is the gilt market? Estimating the price-sensitivity of gilt market investors",
@@ -264,8 +252,7 @@
    "market structure",
    "sovereign debt"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "The shrinking perimeter: does the countercyclical capital buffer push credit to non-banks?",
@@ -279,8 +266,7 @@
    "macroprudential",
    "banks"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Foreign demand for stablecoins and the US dollar",
@@ -320,6 +306,20 @@
    "energy",
    "Europe",
    "policy"
+  ],
+  "paywall": false
+ },
+ {
+  "title": "What Pushes Back If AI Busts",
+  "source": "PIIE RealTime Economics (Jason Furman)",
+  "date": "2026-11-30",
+  "min": 11,
+  "url": "https://www.piie.com/blogs/realtime-economics/2026/what-pushes-back-if-ai-busts",
+  "why": "In the last of his five posts on an AI bust, Furman argues the net hit would be smaller than past capex busts because about 75% of AI spending goes to imported chips and computers and the buildout has added only about 130,000 US jobs, compared with 1.7% of all jobs in the 1990s boom. The offsets are pent-up housing (residential investment returning from 3.6% to its 4.2% average would add about twice the direct AI drag), room for 4 points or more of Fed cuts, and automatic stabilizers, with higher federal debt the main thing that could keep long rates from falling.",
+  "tags": [
+   "AI",
+   "macro",
+   "rates"
   ],
   "paywall": false
  }
