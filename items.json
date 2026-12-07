@@ -11,8 +11,7 @@
    "credit markets",
    "currencies"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Eurosystem losses on interest payments to banks and what to do about them",
@@ -26,8 +25,7 @@
    "banks",
    "rates"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "What Can AI Tell Us About Central Bank Policy?",
@@ -41,8 +39,7 @@
    "rates",
    "central banks"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Washington as Shareholder: Evaluating the Performance of Government Equity Investments in the Energy Sector and Beyond",
@@ -69,20 +66,6 @@
    "China",
    "software",
    "industrial policy"
-  ],
-  "paywall": false
- },
- {
-  "title": "Nervous Lenders Are Safe Lenders",
-  "source": "PIIE RealTime Economics (Jason Furman)",
-  "date": "2026-11-28",
-  "min": 14,
-  "url": "https://www.piie.com/blogs/realtime-economics/2026/nervous-lenders-are-safe-lenders",
-  "why": "Furman argues the AI buildout looks more like 2006 homebuilding than the AAA mortgage securities that turned it into a crisis: it is funded mostly by equity, cash flow and long-term debt whose duration roughly matches the assets, so losses would be large but less likely to be amplified. He flags the risk is rising, since the five biggest AI spenders' capex went from about half of operating cash flow in 2024 to 95% over the last four quarters, with borrowing now funding about a third, and lists what to watch: broad IG spreads, bank lending to nonbanks, private-credit redemption gates and short-term funding in data centers.",
-  "tags": [
-   "AI credit",
-   "financial stability",
-   "private credit"
   ],
   "paywall": false
  },
@@ -129,20 +112,6 @@
   "paywall": true
  },
  {
-  "title": "Beyond banks: what non-banks do (and don't do) to monetary policy",
-  "source": "Bank of England, Bank Underground (Bandera, Bluwstein, Kumhof, Salgado-Moreno, Stevens)",
-  "date": "2026-11-26",
-  "min": 7,
-  "url": "https://bankunderground.co.uk/2026/11/26/beyond-banks-what-non-banks-do-and-dont-do-to-monetary-policy/",
-  "why": "A DSGE model estimated on UK data (only 40% of UK corporate debt is now bank lending, down from 60% in 2008) finds that policy-rate transmission is essentially unchanged as non-banks grow, because banks pass rate moves to NBFIs through wholesale funding and NBFIs pass them on through bond markets. QE is different: its effect depends on why non-banks grew, with the output impact of QE 15.4% larger under a firm-driven NBFI expansion, which matters for how central banks read balance-sheet policy as private credit and funds take share.",
-  "tags": [
-   "monetary policy",
-   "non-banks",
-   "QE"
-  ],
-  "paywall": false
- },
- {
   "title": "The Surprising Stability of Hedge Fund Repo Haircuts",
   "source": "Federal Reserve Board FEDS Notes (Hempel, Kahn, Kurta, Neamtu)",
   "date": "2026-11-25",
@@ -181,34 +150,6 @@
    "commodities",
    "positioning",
    "macro"
-  ],
-  "paywall": false
- },
- {
-  "title": "Special Questions: More than 15 percent of Texas businesses surveyed involved in data center development",
-  "source": "Dallas Fed, Texas Business Outlook Surveys",
-  "date": "2026-11-30",
-  "min": 14,
-  "url": "https://www.dallasfed.org/research/surveys/tbos/2026/2611q",
-  "why": "In a November 16 to 24 survey of 287 Texas executives, 16% said they are directly involved in building, equipping or running data centers, and among the rest 18% report positive spillovers versus about 6% negative, with input-cost pressure, supply-chain strain and wage pressure the main complaints. More than 40% expect a net boost over the next 12 months, while some comments flag stalled projects and data center debt already trading at a discount, a ground-level read on how far the AI capex cycle reaches into the real economy.",
-  "tags": [
-   "AI capex",
-   "data centers",
-   "regional economy"
-  ],
-  "paywall": false
- },
- {
-  "title": "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks",
-  "source": "BIS Working Paper 1401 (Álvarez, Zelpo)",
-  "date": "2026-11-30",
-  "min": 102,
-  "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
-  "why": "Across 56 economies from 2007 to 2025, a one-standard-deviation Chinese demand shock lifts cumulative foreign headline inflation by 0.28 points after a year and 0.36 after two, mostly through energy and food, while adverse Chinese supply shocks have no measurable average effect on foreign inflation. Chinese shocks explain about half of the weak foreign headline inflation in the 2014 to 2016 slowdown, so the useful question for global inflation is what China is buying, not how much it is exporting.",
-  "tags": [
-   "inflation",
-   "China",
-   "commodities"
   ],
   "paywall": false
  },
@@ -252,21 +193,8 @@
    "market structure",
    "sovereign debt"
   ],
-  "paywall": false
- },
- {
-  "title": "The shrinking perimeter: does the countercyclical capital buffer push credit to non-banks?",
-  "source": "ESRB Working Paper No. 156 (Paweł Fiedor)",
-  "date": "2026-12-01",
-  "min": 85,
-  "url": "https://www.esrb.europa.eu/pub/pdf/wp/esrb.wp156.en.pdf",
-  "why": "Banks' share of credit to euro area firms has fallen from 76% in 2003 to 61% in 2026, and across 26 European countries the paper finds that buffer hikes made in reaction to booms are followed by non-bank credit outgrowing bank credit by about nine percentage points per point of buffer, while pre-announced framework increases cause no shift. It is hard evidence on the bank-to-private-credit migration: leakage comes from tightening late in a credit boom, not from the capital rule itself.",
-  "tags": [
-   "private credit",
-   "macroprudential",
-   "banks"
-  ],
-  "paywall": false
+  "paywall": false,
+  "top": true
  },
  {
   "title": "Foreign demand for stablecoins and the US dollar",
@@ -283,33 +211,6 @@
   "paywall": false
  },
  {
-  "title": "Information in (and not in) interest rate surveys",
-  "source": "Banque de France Working Paper 1070 (Laura Coroneo, Adam Golinski)",
-  "date": "2026-11-27",
-  "min": 3,
-  "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/information-and-not-interest-rate-surveys",
-  "why": "A joint shadow-rate term structure model on US yields and Blue Chip surveys from 1987 to 2024 finds forecasters systematically misjudge both the policy reaction function and factor dynamics, so survey-implied 10-year term premia run on average 1.2 percentage points below bond-price measures, at times by more than 2. With long yields back above 5%, it is a reminder that 'term premium' depends on which decomposition you use, and that surveys gauge perceived risk compensation but make worse forecasts.",
-  "tags": [
-   "rates",
-   "term premium"
-  ],
-  "paywall": false
- },
- {
-  "title": "How to ensure European energy security beyond the current crisis",
-  "source": "Bruegel Policy Brief 24/2026 (Henderson, Keliauskaitė, Zachmann)",
-  "date": "2026-12-02",
-  "min": 34,
-  "url": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis",
-  "why": "Coming out of the oil and gas disruptions, Bruegel argues that EU energy security should rest on markets backed by pre-committed rules and a three-level EU alarm system, with any national 'security remits' kept outside the common market so they do not crowd out clean investment. It sets out the trade-offs between resilience, affordability and fossil lock-in that will drive EU storage, LNG contracting and grid spending decisions.",
-  "tags": [
-   "energy",
-   "Europe",
-   "policy"
-  ],
-  "paywall": false
- },
- {
   "title": "What Pushes Back If AI Busts",
   "source": "PIIE RealTime Economics (Jason Furman)",
   "date": "2026-11-30",
@@ -320,6 +221,50 @@
    "AI",
    "macro",
    "rates"
+  ],
+  "paywall": false
+ },
+ {
+  "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+  "source": "Construction Physics (Brian Potter)",
+  "date": "2026-12-04",
+  "min": 22,
+  "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+  "why": "Potter traces how nearly every large drugmaker quit antibiotics after the 1990s, so that over 95% of today's pipeline sits with small, mostly pre-revenue firms, and shows why: new antibiotics are held in reserve and lose to cheap generics, which is how Achaogen won approval for plazomicin and still went bankrupt, its assets selling for $16 million. It is a clear case study in how hit-driven R&D economics, use restrictions and regulation can starve a socially vital drug class of capital, and in why supply-side grants alone (CARB-X has funded 100+ projects, one marketed antibiotic) have not fixed it.",
+  "tags": [
+   "pharma",
+   "industry economics",
+   "R&D"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+  "source": "SemiAnalysis (Dylan Patel et al.; paid post, free section)",
+  "date": "2026-12-04",
+  "min": 22,
+  "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+  "why": "Using trade data, SemiAnalysis shows China reports about 75 times more server imports from Taiwan than Taiwan reports shipping, with Malaysian and Indonesian unit values near $350–450k that point to AI chips, and walks through the November 19 BIS rule that treats remote access as an export, adds five countries to the license list, and tightens foundry shipments. It says about $12.6 billion of AI cloud deals it tracks have already been delayed or cancelled, and expects Chinese labs to train onshore and run inference abroad, which matters for Nvidia, neoclouds and foundry exposure.",
+  "tags": [
+   "AI",
+   "semiconductors",
+   "export controls"
+  ],
+  "paywall": true,
+  "top": true
+ },
+ {
+  "title": "Bye Bye Buffett",
+  "source": "Net Interest (Marc Rubinstein)",
+  "date": "2026-12-02",
+  "min": 31,
+  "url": "https://www.netinterest.co/p/bye-bye-buffett",
+  "why": "After Warren Buffett's death, Rubinstein republishes two of his essays free: one on why Buffett wound up his 31.6%-a-year partnership in 1969 and built Berkshire as a permanent-capital vehicle instead, and one on six of his financial-sector bets from Illinois National Bank to American Express, Salomon, Wells Fargo and Bank of America. It is a practical read on how Buffett underwrote banks and structured other people's money, written by a former financials analyst.",
+  "tags": [
+   "banks",
+   "investing",
+   "capital structure"
   ],
   "paywall": false
  }

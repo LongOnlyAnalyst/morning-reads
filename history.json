@@ -997,7 +997,7 @@
   "source": "Bank of England, Bank Underground (Bandera, Bluwstein, Kumhof, Salgado-Moreno, Stevens)",
   "date": "2026-11-26",
   "listedOn": "2026-11-26",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html",
@@ -1165,7 +1165,7 @@
   "source": "PIIE RealTime Economics (Jason Furman)",
   "date": "2026-11-28",
   "listedOn": "2026-12-01",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.thediff.co/archive/bagehot-from-lombard-to-wall/",
@@ -1197,7 +1197,7 @@
   "source": "Dallas Fed, Texas Business Outlook Surveys",
   "date": "2026-11-30",
   "listedOn": "2026-12-02",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
@@ -1205,7 +1205,7 @@
   "source": "BIS Working Paper 1401 (Álvarez, Zelpo)",
   "date": "2026-11-30",
   "listedOn": "2026-12-02",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.brookings.edu/articles/strengthening-the-resilience-and-liquidity-of-the-us-treasury-market/",
@@ -1237,7 +1237,7 @@
   "source": "Bank of England, Bank Underground (Olga Turko, Andrew Preston)",
   "date": "2026-12-03",
   "listedOn": "2026-12-03",
-  "status": "listed"
+  "status": "top"
  },
  {
   "url": "https://www.esrb.europa.eu/pub/pdf/wp/esrb.wp156.en.pdf",
@@ -1245,7 +1245,7 @@
   "source": "ESRB Working Paper No. 156 (Paweł Fiedor)",
   "date": "2026-12-01",
   "listedOn": "2026-12-03",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
@@ -1261,7 +1261,7 @@
   "source": "Banque de France Working Paper 1070 (Laura Coroneo, Adam Golinski)",
   "date": "2026-11-27",
   "listedOn": "2026-12-03",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis",
@@ -1269,7 +1269,7 @@
   "source": "Bruegel Policy Brief 24/2026 (Henderson, Keliauskaitė, Zachmann)",
   "date": "2026-12-02",
   "listedOn": "2026-12-03",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
@@ -1277,7 +1277,7 @@
   "source": "BIS Bulletin No 142 (Adam Cap, Sebastian Doerr, Kumar Rishabh)",
   "date": "2026-12-04",
   "listedOn": "2026-12-04",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.bruegel.org/analysis/eurosystem-losses-interest-payments-banks-and-what-do-about-them",
@@ -1285,7 +1285,7 @@
   "source": "Bruegel Analysis 40/2026 (Uuriintuya Batsaikhan)",
   "date": "2026-12-03",
   "listedOn": "2026-12-04",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.gmo.com/americas/research-library/what-can-ai-tell-us-about-central-bank-policy/",
@@ -1293,7 +1293,7 @@
   "source": "GMO White Paper (Martin Emery)",
   "date": "2026-12-02",
   "listedOn": "2026-12-04",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/what-pushes-back-if-ai-busts",
@@ -1301,6 +1301,30 @@
   "source": "PIIE RealTime Economics (Jason Furman)",
   "date": "2026-11-30",
   "listedOn": "2026-12-04",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+  "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+  "source": "Construction Physics (Brian Potter)",
+  "date": "2026-12-04",
+  "listedOn": "2026-12-06",
+  "status": "top"
+ },
+ {
+  "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+  "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+  "source": "SemiAnalysis (Dylan Patel et al.; paid post, free section)",
+  "date": "2026-12-04",
+  "listedOn": "2026-12-06",
+  "status": "top"
+ },
+ {
+  "url": "https://www.netinterest.co/p/bye-bye-buffett",
+  "title": "Bye Bye Buffett",
+  "source": "Net Interest (Marc Rubinstein)",
+  "date": "2026-12-02",
+  "listedOn": "2026-12-06",
   "status": "listed"
  }
 ]
