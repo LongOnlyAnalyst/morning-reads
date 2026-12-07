@@ -1005,7 +1005,7 @@
   "source": "Federal Reserve Board FEDS Notes (Hempel, Kahn, Kurta, Neamtu)",
   "date": "2026-11-25",
   "listedOn": "2026-11-26",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261124~6486644873.en.html",
@@ -1077,7 +1077,7 @@
   "source": "SemiAnalysis (Kimbo Chen et al.; paid post, substantive free section)",
   "date": "2026-11-27",
   "listedOn": "2026-11-29",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector",
@@ -1213,7 +1213,7 @@
   "source": "Brookings Hutchins Center (Jack Spira, Nellie Liang)",
   "date": "2026-11-25",
   "listedOn": "2026-12-02",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bostonfed.org/publications/current-policy-perspectives/2026/market-power-tech-change-post-pandemic-labor-share-decline.aspx",
@@ -1237,7 +1237,7 @@
   "source": "Bank of England, Bank Underground (Olga Turko, Andrew Preston)",
   "date": "2026-12-03",
   "listedOn": "2026-12-03",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.esrb.europa.eu/pub/pdf/wp/esrb.wp156.en.pdf",
@@ -1309,7 +1309,7 @@
   "source": "Construction Physics (Brian Potter)",
   "date": "2026-12-04",
   "listedOn": "2026-12-06",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
@@ -1317,7 +1317,7 @@
   "source": "SemiAnalysis (Dylan Patel et al.; paid post, free section)",
   "date": "2026-12-04",
   "listedOn": "2026-12-06",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.netinterest.co/p/bye-bye-buffett",
@@ -1325,6 +1325,38 @@
   "source": "Net Interest (Marc Rubinstein)",
   "date": "2026-12-02",
   "listedOn": "2026-12-06",
+  "status": "listed"
+ },
+ {
+  "url": "https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets",
+  "title": "Elastic in cash, inelastic in repo: Hedge funds in Europe’s sovereign bond and repo markets",
+  "source": "VoxEU/CEPR (Poinelli, Pelizzon, Tomio, Nguyen, Linzert)",
+  "date": "2026-12-04",
+  "listedOn": "2026-12-07",
+  "status": "top"
+ },
+ {
+  "url": "https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/marking-to-mark-ai-t/",
+  "title": "Marking to Mark-AI-t",
+  "source": "Citadel Securities, Global Macro Strategy (Frank Flight)",
+  "date": "2026-12-04",
+  "listedOn": "2026-12-07",
+  "status": "top"
+ },
+ {
+  "url": "https://www.imf.org/en/publications/fandd/issues/2026/12/fiscal-dominance-redux-ricardo-reis",
+  "title": "Fiscal Dominance Redux",
+  "source": "IMF Finance & Development, December 2026 issue (Ricardo Reis)",
+  "date": "2026-12-03",
+  "listedOn": "2026-12-07",
+  "status": "top"
+ },
+ {
+  "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
+  "title": "Europe’s quiet tech champions",
+  "source": "ECB Blog (Luc Laeven)",
+  "date": "2026-12-04",
+  "listedOn": "2026-12-07",
   "status": "listed"
  }
 ]

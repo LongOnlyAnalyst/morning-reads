@@ -98,34 +98,6 @@
   "paywall": false
  },
  {
-  "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
-  "source": "SemiAnalysis (Kimbo Chen et al.; paid post, substantive free section)",
-  "date": "2026-11-27",
-  "min": 26,
-  "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
-  "why": "SemiAnalysis's InferenceX benchmarks show Trainium3 with vLLM beating every accelerator except Vera Rubin on inference performance per TCO dollar, and at a typical 135 tokens/s/user it earns a 73.5% modeled gross margin versus 53% for GB300, despite only 17% of Blackwell Ultra's FP4 flops and half its HBM. That is a hardware-level case that Amazon's custom silicon is now a real price competitor to Nvidia on inference, which bears on Nvidia's pricing power and AWS's AI margins.",
-  "tags": [
-   "AI compute",
-   "semiconductors",
-   "inference economics"
-  ],
-  "paywall": true
- },
- {
-  "title": "The Surprising Stability of Hedge Fund Repo Haircuts",
-  "source": "Federal Reserve Board FEDS Notes (Hempel, Kahn, Kurta, Neamtu)",
-  "date": "2026-11-25",
-  "min": 17,
-  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html",
-  "why": "Using a new transaction-level series of dealer-to-hedge-fund haircuts in sponsored Treasury repo (November 2019 to September 2026), the authors find that central clearing has not changed haircuts and that haircuts are not procyclical, even under stress. That cuts against a core rationale for the SEC clearing mandate and points stress-amplification worries toward futures margins and dealer intermediation capacity instead, which is directly relevant to basis-trade risk.",
-  "tags": [
-   "market structure",
-   "repo",
-   "hedge funds"
-  ],
-  "paywall": false
- },
- {
   "title": "Explaining the stock market: Why is it still so hard?",
   "source": "VoxEU/CEPR (Bryan Kelly, Yinan Su, Chao Zhang)",
   "date": "2026-11-26",
@@ -150,20 +122,6 @@
    "commodities",
    "positioning",
    "macro"
-  ],
-  "paywall": false
- },
- {
-  "title": "Strengthening the resilience and liquidity of the US Treasury market",
-  "source": "Brookings Hutchins Center (Jack Spira, Nellie Liang)",
-  "date": "2026-11-25",
-  "min": 7,
-  "url": "https://www.brookings.edu/articles/strengthening-the-resilience-and-liquidity-of-the-us-treasury-market/",
-  "why": "A summary of the November 17 Hutchins event where Cleveland Fed President Beth Hammack laid out principles for Fed intervention in the $32 trillion Treasury market: a high bar (April 2025 was \"strained but functioning\"), standing repo first and offered all day, and market-functioning purchases reported as a separate balance-sheet line. She also floated running reserves slightly below banks' needs so daily repo use erases stigma and makes leveraged basis traders less sure of a backstop, which bears directly on funding markets and Treasury liquidity.",
-  "tags": [
-   "market structure",
-   "Treasuries",
-   "repo"
   ],
   "paywall": false
  },
@@ -193,8 +151,7 @@
    "market structure",
    "sovereign debt"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Foreign demand for stablecoins and the US dollar",
@@ -236,8 +193,7 @@
    "industry economics",
    "R&D"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
@@ -251,8 +207,7 @@
    "semiconductors",
    "export controls"
   ],
-  "paywall": true,
-  "top": true
+  "paywall": true
  },
  {
   "title": "Bye Bye Buffett",
@@ -265,6 +220,65 @@
    "banks",
    "investing",
    "capital structure"
+  ],
+  "paywall": false
+ },
+ {
+  "title": "Elastic in cash, inelastic in repo: Hedge funds in Europe’s sovereign bond and repo markets",
+  "source": "VoxEU/CEPR (Poinelli, Pelizzon, Tomio, Nguyen, Linzert)",
+  "date": "2026-12-04",
+  "min": 8,
+  "url": "https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets",
+  "why": "Using new SFTR data on who lends and borrows German Bunds, the authors find offshore hedge funds make up about 80% of repo demand and barely respond to price (elasticity 0.11), because their borrowing follows mechanically from cash-futures basis shorts, while the Eurosystem and the debt office supply about 60% of collateral and are the price-elastic side. That demand pushed Bund repo up to 60bp below the ECB deposit rate in 2022, and public securities lending kept repo about 15bp closer to policy, which makes facility design a real monetary-policy lever as basis trades grow.",
+  "tags": [
+   "market structure",
+   "repo",
+   "hedge funds"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Marking to Mark-AI-t",
+  "source": "Citadel Securities, Global Macro Strategy (Frank Flight)",
+  "date": "2026-12-04",
+  "min": 9,
+  "url": "https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/marking-to-mark-ai-t/",
+  "why": "Citadel moves from bearish to neutral on AI now that token-price deflation, permitting risk and flat enterprise spend look priced, favoring hyperscalers over neoclouds (about 35% outperformance since its Tokenomics 2.0 note) while flagging about $145bn of AI lock-up supply before year-end and simulated cyber outages that could hit over $100bn of repo funding. It also estimates financial conditions are about 100bp tighter than this year's easiest point, worth roughly -0.5pp to 2027 GDP against a +0.55pp hyperscaler capex impulse, with the dollar, not equities, the largest driver of the tightening.",
+  "tags": [
+   "AI",
+   "macro",
+   "financial conditions"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Fiscal Dominance Redux",
+  "source": "IMF Finance & Development, December 2026 issue (Ricardo Reis)",
+  "date": "2026-12-03",
+  "min": 7,
+  "url": "https://www.imf.org/en/publications/fandd/issues/2026/12/fiscal-dominance-redux-ricardo-reis",
+  "why": "Reis argues the next form of fiscal dominance will not come through money printing or held-down policy rates but through financial-stability tools that prop up the convenience discount on government debt, which has shrunk since the 2021–23 inflation even as global public debt heads past 100% of GDP. He names four doors (bond-holding rules for banks, bond-market backstops like the 2022 gilt intervention, repo-style swap lines, and stablecoin and CBDC choices), each of which raises demand for sovereign debt at the cost of financial stability, so it is a useful frame for term premia and central bank independence.",
+  "tags": [
+   "rates",
+   "central banking",
+   "fiscal"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Europe’s quiet tech champions",
+  "source": "ECB Blog (Luc Laeven)",
+  "date": "2026-12-04",
+  "min": 5,
+  "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
+  "why": "The ECB's research director argues Europe's tech strength sits in B2B chokepoints of the chip supply chain, with Zeiss, ASML and Infineon built on patient foundation, spinoff and corporate capital rather than venture money, and EU states holding about 40% of high-value patent filings. The risk is that private R&D is only 2.2% of GDP against 2.6% in China and 3.5% in the US and late-stage equity is scarce, so he sees completing the Capital Markets Union as the fix for the scale-up gap.",
+  "tags": [
+   "AI",
+   "supply chains",
+   "capital markets"
   ],
   "paywall": false
  }
