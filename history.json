@@ -1037,7 +1037,7 @@
   "source": "VoxEU/CEPR (Bryan Kelly, Yinan Su, Chao Zhang)",
   "date": "2026-11-26",
   "listedOn": "2026-11-27",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.goldmansachs.com/insights/the-markets/how-hedge-funds-are-navigating-stock-market-volatility",
@@ -1101,7 +1101,7 @@
   "source": "Oxford Institute for Energy Studies, Energy Insight 186 (Farren-Price, Honoré, Sharples)",
   "date": "2026-11-30",
   "listedOn": "2026-11-30",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
@@ -1149,7 +1149,7 @@
   "source": "Columbia CGEP report (Aaron Bartnick)",
   "date": "2026-11-30",
   "listedOn": "2026-12-01",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://rhg.com/research/connected-devices-and-chinas-position-in-the-software-stack/",
@@ -1157,7 +1157,7 @@
   "source": "Rhodium Group (China practice; prepared for the U.S. Chamber of Commerce)",
   "date": "2026-11-30",
   "listedOn": "2026-12-01",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/nervous-lenders-are-safe-lenders",
@@ -1253,7 +1253,7 @@
   "source": "BIS Bulletin No 141 (Rashad Ahmed, Iñaki Aldasoro)",
   "date": "2026-12-03",
   "listedOn": "2026-12-03",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/information-and-not-interest-rate-surveys",
@@ -1349,13 +1349,37 @@
   "source": "IMF Finance & Development, December 2026 issue (Ricardo Reis)",
   "date": "2026-12-03",
   "listedOn": "2026-12-07",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
   "title": "Europe’s quiet tech champions",
   "source": "ECB Blog (Luc Laeven)",
   "date": "2026-12-04",
+  "listedOn": "2026-12-07",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets",
+  "title": "BIS Quarterly Review, December 2026: Rising financing costs bite into markets",
+  "source": "BIS Quarterly Review (overview, with Box B on AI borrowers by Abbassi, Aldasoro, Rishabh)",
+  "date": "2026-12-07",
+  "listedOn": "2026-12-07",
+  "status": "top"
+ },
+ {
+  "url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/why-everyone-is-sounding-the-alarm-351635352/",
+  "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+  "source": "Odd Lots podcast (Bloomberg; Joe Weisenthal, Tracy Alloway with Gorjan Alagic)",
+  "date": "2026-12-07",
+  "listedOn": "2026-12-07",
+  "status": "listed"
+ },
+ {
+  "url": "https://rhg.com/wp-content/uploads/2026/12/Recursive-Self-Denial-US-Tech-Controls-at-a-Crossroads.pdf",
+  "title": "Recursive Self-Denial: US Tech Controls at a Crossroads",
+  "source": "Rhodium Group (Reva Goujon, Ben Reynolds)",
+  "date": "2026-12-02",
   "listedOn": "2026-12-07",
   "status": "listed"
  }
