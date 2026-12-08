@@ -137,7 +137,8 @@
    "semiconductors",
    "export controls"
   ],
-  "paywall": true
+  "paywall": true,
+  "top": true
  },
  {
   "title": "Bye Bye Buffett",
@@ -165,8 +166,7 @@
    "repo",
    "hedge funds"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Marking to Mark-AI-t",
@@ -180,8 +180,7 @@
    "macro",
    "financial conditions"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Fiscal Dominance Redux",
@@ -223,8 +222,7 @@
    "financial stability",
    "credit markets"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
@@ -253,5 +251,35 @@
    "compute"
   ],
   "paywall": false
+ },
+ {
+  "title": "The AI Swing States: Bargaining for Power in the AI Economy",
+  "source": "Goldman Sachs Global Institute (Jared Cohen, with Lucas Greenbaum and Eliza Sandell)",
+  "date": "2026-12-07",
+  "min": 22,
+  "url": "https://www.goldmansachs.com/what-we-do/goldman-sachs-global-institute/articles/the-ai-swing-states-bargaining-for-power-in-the-ai-economy",
+  "why": "Cohen maps which countries outside the US and China hold real leverage in the AI buildout: industrial gatekeepers like TSMC, SK hynix, ASML (€28 billion of R&D from 2015 to 2025) and ZEISS, plus Gulf capital and energy, France's 95% low-carbon power and big-adoption markets such as India and Indonesia, against GS Research's estimate that US data centers alone will need about 108 GW by 2030. His test is whether that importance turns into retained capability and bargaining room, and he takes the counterargument seriously that AI has so far concentrated power in Washington and Beijing, which matters for how durable the supply-chain chokepoint premium is.",
+  "tags": [
+   "AI",
+   "geopolitics",
+   "supply chains"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "AI Will Help Budgets, Unlikely to Save Them",
+  "source": "PIIE RealTime Economics (Jason Furman)",
+  "date": "2026-12-06",
+  "min": 13,
+  "url": "https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them",
+  "why": "Furman finds that none of 16 advanced-economy fiscal authorities has raised its productivity forecast since 2019 (CBO adds just 0.1 point for AI), while Kalshi and his own survey imply about 2.3% productivity growth, and estimates the US would need 0.8 to 1.8 points of extra GDP growth sustained for decades to reach fiscal sustainability. He walks through the swing factors that decide the answer, including whether faster growth lifts interest rates, the capital share of income and how much governments spend the windfall, which frames the AI-productivity bull case for long-end rates and term premium.",
+  "tags": [
+   "AI",
+   "fiscal",
+   "rates"
+  ],
+  "paywall": false,
+  "top": true
  }
 ]

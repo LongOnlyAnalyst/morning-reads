@@ -25,7 +25,7 @@
     "AI",
     "compute economics"
    ],
-   "ratedAt": "2026-12-07T13:58:16.393Z",
+   "ratedAt": "2026-12-07T14:15:53.292Z",
    "readAt": "2026-11-02T14:10:21.647Z"
   },
   "https://www.federalreserve.gov/econres/notes/feds-notes/treasury-issuance-and-dealer-balance-sheets-20261030.html": {
@@ -40,7 +40,7 @@
     "Treasuries",
     "repo"
    ],
-   "ratedAt": "2026-12-07T13:58:16.393Z",
+   "ratedAt": "2026-12-07T14:15:53.292Z",
    "readAt": "2026-11-02T14:10:21.653Z"
   },
   "https://www.goldmansachs.com/insights/articles/the-outlook-for-us-housing-in-2027-amid-rising-mortgage-rates": {
@@ -98,7 +98,7 @@
     "AI credit",
     "macro"
    ],
-   "ratedAt": "2026-12-07T13:58:16.393Z",
+   "ratedAt": "2026-12-07T14:15:53.292Z",
    "readAt": "2026-10-30T16:23:00.602Z"
   },
   "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/october-update/": {
@@ -143,7 +143,21 @@
     "monetary history",
     "dollarisation"
    ]
+  },
+  "https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/marking-to-mark-ai-t/": {
+   "url": "https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/marking-to-mark-ai-t/",
+   "rating": "good",
+   "ratedAt": "2026-12-07T14:15:49.102Z",
+   "read": true,
+   "readAt": "2026-12-07T14:15:50.289Z",
+   "source": "Citadel Securities, Global Macro Strategy (Frank Flight)",
+   "title": "Marking to Mark-AI-t",
+   "tags": [
+    "AI",
+    "macro",
+    "financial conditions"
+   ]
   }
  },
- "updated": "2026-12-07T14:01:30.910769+00:00"
+ "updated": "2026-12-08T11:34:08.410642+00:00"
 }

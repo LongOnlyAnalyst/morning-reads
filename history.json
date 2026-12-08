@@ -1317,7 +1317,7 @@
   "source": "SemiAnalysis (Dylan Patel et al.; paid post, free section)",
   "date": "2026-12-04",
   "listedOn": "2026-12-06",
-  "status": "listed"
+  "status": "top"
  },
  {
   "url": "https://www.netinterest.co/p/bye-bye-buffett",
@@ -1333,7 +1333,7 @@
   "source": "VoxEU/CEPR (Poinelli, Pelizzon, Tomio, Nguyen, Linzert)",
   "date": "2026-12-04",
   "listedOn": "2026-12-07",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/marking-to-mark-ai-t/",
@@ -1341,7 +1341,7 @@
   "source": "Citadel Securities, Global Macro Strategy (Frank Flight)",
   "date": "2026-12-04",
   "listedOn": "2026-12-07",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.imf.org/en/publications/fandd/issues/2026/12/fiscal-dominance-redux-ricardo-reis",
@@ -1365,7 +1365,7 @@
   "source": "BIS Quarterly Review (overview, with Box B on AI borrowers by Abbassi, Aldasoro, Rishabh)",
   "date": "2026-12-07",
   "listedOn": "2026-12-07",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/why-everyone-is-sounding-the-alarm-351635352/",
@@ -1382,5 +1382,21 @@
   "date": "2026-12-02",
   "listedOn": "2026-12-07",
   "status": "listed"
+ },
+ {
+  "url": "https://www.goldmansachs.com/what-we-do/goldman-sachs-global-institute/articles/the-ai-swing-states-bargaining-for-power-in-the-ai-economy",
+  "title": "The AI Swing States: Bargaining for Power in the AI Economy",
+  "source": "Goldman Sachs Global Institute (Jared Cohen, with Lucas Greenbaum and Eliza Sandell)",
+  "date": "2026-12-07",
+  "listedOn": "2026-12-08",
+  "status": "top"
+ },
+ {
+  "url": "https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them",
+  "title": "AI Will Help Budgets, Unlikely to Save Them",
+  "source": "PIIE RealTime Economics (Jason Furman)",
+  "date": "2026-12-06",
+  "listedOn": "2026-12-08",
+  "status": "top"
  }
 ]
