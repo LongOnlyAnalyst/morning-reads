@@ -42,34 +42,6 @@
   "paywall": false
  },
  {
-  "title": "Bagehot, from Lombard to Wall",
-  "source": "The Diff (Byrne Hobart; free issue)",
-  "date": "2026-11-30",
-  "min": 14,
-  "url": "https://www.thediff.co/archive/bagehot-from-lombard-to-wall/",
-  "why": "Hobart traces the lender-of-last-resort idea from the Panic of 1907 and Bagehot's 'lend freely' through central banks buying long-duration debt, and argues that equities now matter enough to employment that policymakers effectively have to think about the S&P. He makes the case that deliberately vague, discretionary rules work better than explicit ones, which is a useful frame for the Fed's reaction function in an AI-driven equity market; the same issue also covers US-China AI supply chains and activist short sellers.",
-  "tags": [
-   "central banks",
-   "financial stability",
-   "equities"
-  ],
-  "paywall": false
- },
- {
-  "title": "Is a Confused Market at Risk of Mispricing Commodities?",
-  "source": "Man Group, Views from the Floor (Albert Chu, Nick Wilcox)",
-  "date": "2026-12-01",
-  "min": 7,
-  "url": "https://www.man.com/insights/views-from-the-floor-2026-1-Dec",
-  "why": "Man argues oil, gold and copper have been trading on AI sentiment and macro jitters rather than physical balances: more than 80% of disrupted Gulf crude is now leaving by alternative routes, seaborne crude in transit is at a decade-plus high, and global oil demand growth has turned negative while GDP holds up. It also notes AI data centres are under 1% of copper demand even as copper trades in lockstep with tech, which frames where commodity prices could decouple once forced selling fades.",
-  "tags": [
-   "commodities",
-   "positioning",
-   "macro"
-  ],
-  "paywall": false
- },
- {
   "title": "December: Technicals are Healing",
   "source": "Citadel Securities, Global Market Intelligence (Scott Rubner)",
   "date": "2026-12-02",
@@ -98,34 +70,6 @@
   "paywall": false
  },
  {
-  "title": "What Pushes Back If AI Busts",
-  "source": "PIIE RealTime Economics (Jason Furman)",
-  "date": "2026-11-30",
-  "min": 11,
-  "url": "https://www.piie.com/blogs/realtime-economics/2026/what-pushes-back-if-ai-busts",
-  "why": "In the last of his five posts on an AI bust, Furman argues the net hit would be smaller than past capex busts because about 75% of AI spending goes to imported chips and computers and the buildout has added only about 130,000 US jobs, compared with 1.7% of all jobs in the 1990s boom. The offsets are pent-up housing (residential investment returning from 3.6% to its 4.2% average would add about twice the direct AI drag), room for 4 points or more of Fed cuts, and automatic stabilizers, with higher federal debt the main thing that could keep long rates from falling.",
-  "tags": [
-   "AI",
-   "macro",
-   "rates"
-  ],
-  "paywall": false
- },
- {
-  "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
-  "source": "Construction Physics (Brian Potter)",
-  "date": "2026-12-04",
-  "min": 22,
-  "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-  "why": "Potter traces how nearly every large drugmaker quit antibiotics after the 1990s, so that over 95% of today's pipeline sits with small, mostly pre-revenue firms, and shows why: new antibiotics are held in reserve and lose to cheap generics, which is how Achaogen won approval for plazomicin and still went bankrupt, its assets selling for $16 million. It is a clear case study in how hit-driven R&D economics, use restrictions and regulation can starve a socially vital drug class of capital, and in why supply-side grants alone (CARB-X has funded 100+ projects, one marketed antibiotic) have not fixed it.",
-  "tags": [
-   "pharma",
-   "industry economics",
-   "R&D"
-  ],
-  "paywall": false
- },
- {
   "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
   "source": "SemiAnalysis (Dylan Patel et al.; paid post, free section)",
   "date": "2026-12-04",
@@ -137,8 +81,7 @@
    "semiconductors",
    "export controls"
   ],
-  "paywall": true,
-  "top": true
+  "paywall": true
  },
  {
   "title": "Bye Bye Buffett",
@@ -264,8 +207,7 @@
    "geopolitics",
    "supply chains"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "AI Will Help Budgets, Unlikely to Save Them",
@@ -279,7 +221,64 @@
    "fiscal",
    "rates"
   ],
+  "paywall": false
+ },
+ {
+  "title": "Worried About Your AI Exposure? Check Your Momentum Risk First",
+  "source": "Man Group, Views from the Floor (Monica Gupta, John Lidington)",
+  "date": "2026-12-08",
+  "min": 4,
+  "url": "https://www.man.com/insights/views-from-the-floor-2026-8-Dec",
+  "why": "Man's data show the average correlation across global momentum, growth, tech, semis and South Korean equities tripled from about 0.2 in 2023 to about 0.6 in 2026, so 'diversified' sleeves sold off together in July, October and November, handing raw momentum its worst monthly loss of the 2000s in EM and its worst since 2009 in developed markets (July was a 3.5 standard deviation loss). Inside sectors the split is stark: semis ran +0.6 correlated with momentum and software -0.7, data-centre builders +0.5 and AI-exposed business services -0.6, which is a practical case for checking factor exposure by holding rather than by sector bucket.",
+  "tags": [
+   "positioning",
+   "factors",
+   "AI"
+  ],
   "paywall": false,
   "top": true
+ },
+ {
+  "title": "IIF Chief Economist Dispatch: AI and the Global Economy in 2027",
+  "source": "Institute of International Finance (Marcello Estevão)",
+  "date": "2026-12-07",
+  "min": 6,
+  "url": "https://www.iif.com/Publications/ID/6816/IIF-Chief-Economist-Dispatch-AI-and-the-Global-Economy-in-2027",
+  "why": "The IIF estimates a 20% shortfall in 2027 operating cash flow would lift the five largest AI spenders' external financing need from about $259 billion to $460 billion if capex plans held, and that a 10–15% capex cut would take only 0.16–0.24% off US value added versus 1.1–1.6% in Taiwan and 0.5–0.8% in Vietnam, because imports absorb roughly half the US demand impulse. It also argues the bond repricing has come through real yields, so narrow credit spreads should not be read as cheap financing, and maps how an AI valuation correction, an energy shock and a fiscal shock would hit Treasuries, spreads and EM flows differently.",
+  "tags": [
+   "AI",
+   "capital flows",
+   "macro"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "New “Excess Capacity” Tariffs Will Hit China Harder",
+  "source": "Rhodium Group (Charles Austin Jordan, Jeremy Smith)",
+  "date": "2026-12-07",
+  "min": 8,
+  "url": "https://rhg.com/research/new-excess-capacity-tariffs-will-hit-china-harder/",
+  "why": "Behind the seemingly uniform 15–20% Section 301 'excess capacity' rates, China alone is denied the Section 232 and roughly 2,100-product exemptions, so Rhodium estimates the trade-weighted US tariff on Chinese imports rises from 25.7% to 33.6–36.4% and the like-for-like gap versus the other 13 targeted economies widens 6.2 points, to 19.6. Sector gaps are larger still (China vehicles and parts 50.6–61.4% versus about 14% for Japan), which sharpens the ex-China sourcing shift and matters for anyone modelling import costs, margins or supply-chain relocation.",
+  "tags": [
+   "trade",
+   "China",
+   "tariffs"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "AI can now learn from practice almost as much as humans on EBR-bench",
+  "source": "Epoch AI, Data Insight (Benjamin Ou)",
+  "date": "2026-12-07",
+  "min": 3,
+  "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
+  "why": "On Epoch's long-horizon board-game benchmark, Gemini 4 Carbon completes about seven more of 21 objectives after eight practice games, 80% of the median human's gain, and Gemini 4 Neon and Fable 5.2 gain about half as much; earlier models often did not improve at all. Because weights are frozen, the gains come from better note-taking and memory use, an early measurable sign of in-context learning on long tasks that bears on how useful agents become (Epoch flags the benchmark is near its ceiling).",
+  "tags": [
+   "AI",
+   "capabilities"
+  ],
+  "paywall": false
  }
 ]

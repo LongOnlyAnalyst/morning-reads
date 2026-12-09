@@ -1173,7 +1173,7 @@
   "source": "The Diff (Byrne Hobart; free issue)",
   "date": "2026-11-30",
   "listedOn": "2026-12-01",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.stlouisfed.org/on-the-economy/2026/nov/hyperscalers-financing-ai-investment-boom",
@@ -1189,7 +1189,7 @@
   "source": "Man Group, Views from the Floor (Albert Chu, Nick Wilcox)",
   "date": "2026-12-01",
   "listedOn": "2026-12-02",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.dallasfed.org/research/surveys/tbos/2026/2611q",
@@ -1301,7 +1301,7 @@
   "source": "PIIE RealTime Economics (Jason Furman)",
   "date": "2026-11-30",
   "listedOn": "2026-12-04",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
@@ -1309,7 +1309,7 @@
   "source": "Construction Physics (Brian Potter)",
   "date": "2026-12-04",
   "listedOn": "2026-12-06",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
@@ -1317,7 +1317,7 @@
   "source": "SemiAnalysis (Dylan Patel et al.; paid post, free section)",
   "date": "2026-12-04",
   "listedOn": "2026-12-06",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.netinterest.co/p/bye-bye-buffett",
@@ -1389,7 +1389,7 @@
   "source": "Goldman Sachs Global Institute (Jared Cohen, with Lucas Greenbaum and Eliza Sandell)",
   "date": "2026-12-07",
   "listedOn": "2026-12-08",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them",
@@ -1397,6 +1397,38 @@
   "source": "PIIE RealTime Economics (Jason Furman)",
   "date": "2026-12-06",
   "listedOn": "2026-12-08",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.man.com/insights/views-from-the-floor-2026-8-Dec",
+  "title": "Worried About Your AI Exposure? Check Your Momentum Risk First",
+  "source": "Man Group, Views from the Floor (Monica Gupta, John Lidington)",
+  "date": "2026-12-08",
+  "listedOn": "2026-12-09",
   "status": "top"
+ },
+ {
+  "url": "https://www.iif.com/Publications/ID/6816/IIF-Chief-Economist-Dispatch-AI-and-the-Global-Economy-in-2027",
+  "title": "IIF Chief Economist Dispatch: AI and the Global Economy in 2027",
+  "source": "Institute of International Finance (Marcello Estevão)",
+  "date": "2026-12-07",
+  "listedOn": "2026-12-09",
+  "status": "top"
+ },
+ {
+  "url": "https://rhg.com/research/new-excess-capacity-tariffs-will-hit-china-harder/",
+  "title": "New “Excess Capacity” Tariffs Will Hit China Harder",
+  "source": "Rhodium Group (Charles Austin Jordan, Jeremy Smith)",
+  "date": "2026-12-07",
+  "listedOn": "2026-12-09",
+  "status": "top"
+ },
+ {
+  "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
+  "title": "AI can now learn from practice almost as much as humans on EBR-bench",
+  "source": "Epoch AI, Data Insight (Benjamin Ou)",
+  "date": "2026-12-07",
+  "listedOn": "2026-12-09",
+  "status": "listed"
  }
 ]
