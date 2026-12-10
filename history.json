@@ -1285,7 +1285,7 @@
   "source": "Bruegel Analysis 40/2026 (Uuriintuya Batsaikhan)",
   "date": "2026-12-03",
   "listedOn": "2026-12-04",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.gmo.com/americas/research-library/what-can-ai-tell-us-about-central-bank-policy/",
@@ -1293,7 +1293,7 @@
   "source": "GMO White Paper (Martin Emery)",
   "date": "2026-12-02",
   "listedOn": "2026-12-04",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/what-pushes-back-if-ai-busts",
@@ -1317,7 +1317,7 @@
   "source": "SemiAnalysis (Dylan Patel et al.; paid post, free section)",
   "date": "2026-12-04",
   "listedOn": "2026-12-06",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.netinterest.co/p/bye-bye-buffett",
@@ -1325,7 +1325,7 @@
   "source": "Net Interest (Marc Rubinstein)",
   "date": "2026-12-02",
   "listedOn": "2026-12-06",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets",
@@ -1357,7 +1357,7 @@
   "source": "ECB Blog (Luc Laeven)",
   "date": "2026-12-04",
   "listedOn": "2026-12-07",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets",
@@ -1381,7 +1381,7 @@
   "source": "Rhodium Group (Reva Goujon, Ben Reynolds)",
   "date": "2026-12-02",
   "listedOn": "2026-12-07",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.goldmansachs.com/what-we-do/goldman-sachs-global-institute/articles/the-ai-swing-states-bargaining-for-power-in-the-ai-economy",
@@ -1405,7 +1405,7 @@
   "source": "Man Group, Views from the Floor (Monica Gupta, John Lidington)",
   "date": "2026-12-08",
   "listedOn": "2026-12-09",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.iif.com/Publications/ID/6816/IIF-Chief-Economist-Dispatch-AI-and-the-Global-Economy-in-2027",
@@ -1413,7 +1413,7 @@
   "source": "Institute of International Finance (Marcello Estevão)",
   "date": "2026-12-07",
   "listedOn": "2026-12-09",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://rhg.com/research/new-excess-capacity-tariffs-will-hit-china-harder/",
@@ -1421,7 +1421,7 @@
   "source": "Rhodium Group (Charles Austin Jordan, Jeremy Smith)",
   "date": "2026-12-07",
   "listedOn": "2026-12-09",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
@@ -1429,6 +1429,54 @@
   "source": "Epoch AI, Data Insight (Benjamin Ou)",
   "date": "2026-12-07",
   "listedOn": "2026-12-09",
+  "status": "listed"
+ },
+ {
+  "url": "https://cepr.org/voxeu/columns/us-economys-changing-vulnerability-oil-shocks",
+  "title": "The US economy’s changing vulnerability to oil shocks",
+  "source": "VoxEU/CEPR (Leiva-León, Olivei, Patvakanian, Tang, Zakrajšek; Boston Fed)",
+  "date": "2026-12-10",
+  "listedOn": "2026-12-10",
+  "status": "top"
+ },
+ {
+  "url": "https://www.imf.org/en/blogs/articles/2026/12/08/timely-and-credible-fiscal-adjustment-can-lower-debt-risks-and-protect-durable-economic-growth",
+  "title": "Timely and Credible Fiscal Adjustment Can Lower Debt Risks and Protect Durable Economic Growth",
+  "source": "IMF Blog (Silvana Tenreyro, Rodrigo Valdés)",
+  "date": "2026-12-08",
+  "listedOn": "2026-12-10",
+  "status": "top"
+ },
+ {
+  "url": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+  "title": "The Gift of a Small But Growing Addressable Market",
+  "source": "The Diff (Byrne Hobart; free issue)",
+  "date": "2026-12-07",
+  "listedOn": "2026-12-10",
+  "status": "top"
+ },
+ {
+  "url": "https://cepr.org/voxeu/columns/stablecoins-and-genius-act-lessons-monetary-history",
+  "title": "Stablecoins and the GENIUS Act: Lessons from monetary history",
+  "source": "VoxEU/CEPR (Michael Bordo, Carolyn Wilkins)",
+  "date": "2026-12-09",
+  "listedOn": "2026-12-10",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.bis.org/publications/working-paper-1404-term-structure-dollar-funding",
+  "title": "The term structure of dollar funding",
+  "source": "BIS Working Paper No 1404 (Cara Bordier, Angelo Ranaldo, Andreas Schrimpf; 89-page PDF, summary page ~3 min)",
+  "date": "2026-12-04",
+  "listedOn": "2026-12-10",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.energypolicy.columbia.edu/venezuelas-oil-revenues-under-us-control-and-the-implications-for-energy-relations-and-nation-building-qa/",
+  "title": "Venezuela’s Oil Revenues under US Control and the Implications for Energy Relations and Nation Building: Q&A",
+  "source": "Columbia CGEP (Luisa Palacios, Roxanna Vigil)",
+  "date": "2026-12-03",
+  "listedOn": "2026-12-10",
   "status": "listed"
  }
 ]
