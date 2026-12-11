@@ -1,5 +1,64 @@
 [
  {
+  "title": "What has Europe’s post-2014 defence spending increase bought?",
+  "source": "Bruegel (Jordan Becker, Francis X. Murphy, Ryan Van Wie)",
+  "date": "2026-12-11",
+  "min": 8,
+  "url": "https://www.bruegel.org/analysis/what-has-europes-post-2014-defence-spending-increase-bought",
+  "why": "Using NATO data for 2008–2025, the authors find the average European ally spent about 60% more on defence in real terms in 2025 than in 2014 and nearly three times as much on equipment, yet fielded about 10% fewer troops and only about 15% more armoured vehicles and 14% more quality-weighted air power; only the six allies bordering Russia added troops, about 21,800 more than the rest after 2014. That gap between money and capacity (rising unit costs, small hesitant orders, spending that goes to domestic jobs) matters for anyone pricing the European rearmament trade and the fiscal cost behind it, and they argue NATO should publish what the spending actually buys.",
+  "tags": [
+   "defence",
+   "fiscal policy",
+   "Europe"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Are the Fed and the ECB drifting apart?",
+  "source": "PIIE RealTime Economics (Patrick Honohan)",
+  "date": "2026-12-10",
+  "min": 7,
+  "url": "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart",
+  "why": "The former Irish central bank governor compares how the two mandates have moved since the GFC: the ECB has been handed more (supervision, financial-stability coordination, a digital euro), while the Fed has been fenced in (Dodd-Frank limits on non-bank lending, no CBDC, a lighter-touch supervisory stance and staff cuts under Warsh's 'regime change'). He concludes the gap is not yet a 'yawning gulf' since both are hiking with inflation near twice target and swap lines and Basel cooperation are intact, but warns diverging approaches could hamper crisis management, which is timely the day after the Fed's hike and a week before the ECB meets.",
+  "tags": [
+   "central banks",
+   "rates",
+   "financial stability"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+  "source": "Odd Lots podcast (Bloomberg; Joe Weisenthal, Tracy Alloway with Anna Wong)",
+  "date": "2026-12-10",
+  "min": 44,
+  "url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation-351887210/",
+  "why": "Recorded for CPI day, the day after the Fed hiked: Wong explains how the Bloomberg Price Project rebuilds CPI from alternative data (USDA surveys, vehicle transactions, rental listings, card and software purchases) into about 1,000 line items, and how its trimmed-mean read compares with the official numbers Warsh has pointed to. The useful bits for rates are her case that current goods inflation is diesel and freight pass-through rather than leftover tariffs, the software weight behind the PCE–CPI gap, and what is happening at the BLS. Summary is from the episode notes and a transcript summary (audio, not heard).",
+  "tags": [
+   "inflation",
+   "macro",
+   "data"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Risk reclassified: The changing geography of homeowners insurance prices",
+  "source": "Brookings, Hutchins Center (Judson Boomhower, Meredith Fowlie)",
+  "date": "2026-12-09",
+  "min": 2,
+  "url": "https://www.brookings.edu/articles/risk-reclassified-the-changing-geography-of-homeowners-insurance-prices/",
+  "why": "From State Farm rate filings, the authors rebuild the premium for a standard $300,000 policy in every populated square kilometer of California, Colorado and Texas for 2010–2025, showing how catastrophe-model pricing pushed costs onto high-hazard cells: California's median rose 41% but the 95th percentile 96%, while Colorado's hail risk lifted premiums more evenly (median +135%). In Texas the lowest income decile is over-represented in the highest-premium areas, a housing-affordability and mortgage-credit issue the summary links to a full paper.",
+  "tags": [
+   "insurance",
+   "housing",
+   "climate risk"
+  ],
+  "paywall": false
+ },
+ {
   "title": "AI firms’ FX borrowing",
   "source": "BIS Bulletin No 142 (Adam Cap, Sebastian Doerr, Kumar Rishabh)",
   "date": "2026-12-04",
@@ -10,20 +69,6 @@
    "AI credit",
    "credit markets",
    "currencies"
-  ],
-  "paywall": false
- },
- {
-  "title": "December: Technicals are Healing",
-  "source": "Citadel Securities, Global Market Intelligence (Scott Rubner)",
-  "date": "2026-12-02",
-  "min": 14,
-  "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/",
-  "why": "After November's tech unwind, Rubner's models show CTAs covered about $18.1 billion from the November 20 lows yet still sit at -2.9σ, dealers flipped back to long gamma, and 10% vol-target funds hold only 35% equity exposure, while retail bought $20.3 billion on Citadel's platform (plus a record $38 billion in ETFs) and buyback authorizations hit a record $1.65 trillion. With implied vol now at its widest discount to realized since April 2025, the mechanical re-leveraging as November's swings roll out of risk windows is the main year-end tailwind to watch.",
-  "tags": [
-   "positioning",
-   "flows",
-   "volatility"
   ],
   "paywall": false
  },
@@ -112,20 +157,6 @@
   "paywall": false
  },
  {
-  "title": "The AI Swing States: Bargaining for Power in the AI Economy",
-  "source": "Goldman Sachs Global Institute (Jared Cohen, with Lucas Greenbaum and Eliza Sandell)",
-  "date": "2026-12-07",
-  "min": 22,
-  "url": "https://www.goldmansachs.com/what-we-do/goldman-sachs-global-institute/articles/the-ai-swing-states-bargaining-for-power-in-the-ai-economy",
-  "why": "Cohen maps which countries outside the US and China hold real leverage in the AI buildout: industrial gatekeepers like TSMC, SK hynix, ASML (€28 billion of R&D from 2015 to 2025) and ZEISS, plus Gulf capital and energy, France's 95% low-carbon power and big-adoption markets such as India and Indonesia, against GS Research's estimate that US data centers alone will need about 108 GW by 2030. His test is whether that importance turns into retained capability and bargaining room, and he takes the counterargument seriously that AI has so far concentrated power in Washington and Beijing, which matters for how durable the supply-chain chokepoint premium is.",
-  "tags": [
-   "AI",
-   "geopolitics",
-   "supply chains"
-  ],
-  "paywall": false
- },
- {
   "title": "AI Will Help Budgets, Unlikely to Save Them",
   "source": "PIIE RealTime Economics (Jason Furman)",
   "date": "2026-12-06",
@@ -150,20 +181,6 @@
    "positioning",
    "factors",
    "AI"
-  ],
-  "paywall": false
- },
- {
-  "title": "IIF Chief Economist Dispatch: AI and the Global Economy in 2027",
-  "source": "Institute of International Finance (Marcello Estevão)",
-  "date": "2026-12-07",
-  "min": 6,
-  "url": "https://www.iif.com/Publications/ID/6816/IIF-Chief-Economist-Dispatch-AI-and-the-Global-Economy-in-2027",
-  "why": "The IIF estimates a 20% shortfall in 2027 operating cash flow would lift the five largest AI spenders' external financing need from about $259 billion to $460 billion if capex plans held, and that a 10–15% capex cut would take only 0.16–0.24% off US value added versus 1.1–1.6% in Taiwan and 0.5–0.8% in Vietnam, because imports absorb roughly half the US demand impulse. It also argues the bond repricing has come through real yields, so narrow credit spreads should not be read as cheap financing, and maps how an AI valuation correction, an energy shock and a fiscal shock would hit Treasuries, spreads and EM flows differently.",
-  "tags": [
-   "AI",
-   "capital flows",
-   "macro"
   ],
   "paywall": false
  },
@@ -206,8 +223,7 @@
    "energy",
    "monetary policy"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Timely and Credible Fiscal Adjustment Can Lower Debt Risks and Protect Durable Economic Growth",
@@ -221,8 +237,7 @@
    "rates",
    "sovereign debt"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "The Gift of a Small But Growing Addressable Market",
@@ -236,8 +251,7 @@
    "industry structure",
    "strategy"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Stablecoins and the GENIUS Act: Lessons from monetary history",
@@ -264,20 +278,6 @@
    "market structure",
    "FX funding",
    "currencies"
-  ],
-  "paywall": false
- },
- {
-  "title": "Venezuela’s Oil Revenues under US Control and the Implications for Energy Relations and Nation Building: Q&A",
-  "source": "Columbia CGEP (Luisa Palacios, Roxanna Vigil)",
-  "date": "2026-12-03",
-  "min": 7,
-  "url": "https://www.energypolicy.columbia.edu/venezuelas-oil-revenues-under-us-control-and-the-implications-for-energy-relations-and-nation-building-qa/",
-  "why": "The State Department's custody-account report shows about $12 billion deposited in the first nine months of 2026, against an estimated $20 billion-plus of Venezuelan oil exports (about 1 million b/d at roughly $74), with the US taking about 60% of barrels and supplying nearly all diluent imports. The authors explain the gap as netting of diluents, shipping and PDVSA fees, and expect the incoming Congress to push for an independent audit, which matters for how durable the current Venezuela barrel flow is.",
-  "tags": [
-   "energy",
-   "geopolitics",
-   "commodities"
   ],
   "paywall": false
  }
