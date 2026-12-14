@@ -1333,7 +1333,7 @@
   "source": "VoxEU/CEPR (Poinelli, Pelizzon, Tomio, Nguyen, Linzert)",
   "date": "2026-12-04",
   "listedOn": "2026-12-07",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/marking-to-mark-ai-t/",
@@ -1485,7 +1485,7 @@
   "source": "Bruegel (Jordan Becker, Francis X. Murphy, Ryan Van Wie)",
   "date": "2026-12-11",
   "listedOn": "2026-12-11",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart",
@@ -1493,7 +1493,7 @@
   "source": "PIIE RealTime Economics (Patrick Honohan)",
   "date": "2026-12-10",
   "listedOn": "2026-12-11",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation-351887210/",
@@ -1501,7 +1501,7 @@
   "source": "Odd Lots podcast (Bloomberg; Joe Weisenthal, Tracy Alloway with Anna Wong)",
   "date": "2026-12-10",
   "listedOn": "2026-12-11",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.brookings.edu/articles/risk-reclassified-the-changing-geography-of-homeowners-insurance-prices/",
@@ -1509,6 +1509,38 @@
   "source": "Brookings, Hutchins Center (Judson Boomhower, Meredith Fowlie)",
   "date": "2026-12-09",
   "listedOn": "2026-12-11",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.netinterest.co/p/nvidias-unwind",
+  "title": "Nvidia’s Unwind",
+  "source": "Net Interest (Marc Rubinstein; paid post, free preview)",
+  "date": "2026-12-12",
+  "listedOn": "2026-12-13",
+  "status": "top"
+ },
+ {
+  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
+  "title": "Consumer Sentiment Still Matters: How Consumers Responded to the 2025 Tariffs",
+  "source": "Fed FEDS Notes (Sinem Hacıoğlu-Hoke, Leo Feler)",
+  "date": "2026-12-11",
+  "listedOn": "2026-12-13",
+  "status": "top"
+ },
+ {
+  "url": "https://www.kkr.com/insights/outlook",
+  "title": "From Escalator to Staircase: Outlook for 2027",
+  "source": "KKR Global Macro & Asset Allocation (Henry McVey; 92-page PDF, web summary ~14 min)",
+  "date": "2026-12-10",
+  "listedOn": "2026-12-13",
+  "status": "top"
+ },
+ {
+  "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+  "title": "The Structure of Technological Search",
+  "source": "Construction Physics (Brian Potter)",
+  "date": "2026-12-10",
+  "listedOn": "2026-12-13",
   "status": "listed"
  }
 ]

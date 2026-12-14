@@ -1,5 +1,63 @@
 [
  {
+  "title": "Nvidia’s Unwind",
+  "source": "Net Interest (Marc Rubinstein; paid post, free preview)",
+  "date": "2026-12-12",
+  "min": 10,
+  "url": "https://www.netinterest.co/p/nvidias-unwind",
+  "why": "Rubinstein reads Nvidia's latest 10-Q as a bank balance sheet: $114 billion of equity stakes (54% of shareholders' equity) plus $31 billion committed, $32 billion of neocloud revenue backstops, $3.5 billion of neocloud debt guarantees, and a $105 billion lease guarantee for OpenAI's Ohio site until OpenAI is rated A- or better. If the hub of AI financing pulls back, the ~150 neoclouds look like early aircraft lessors, where funding dried up in a downturn and the field consolidated around investment-grade balance sheets.",
+  "tags": [
+   "AI credit",
+   "AI",
+   "financial stability"
+  ],
+  "paywall": true,
+  "top": true
+ },
+ {
+  "title": "Consumer Sentiment Still Matters: How Consumers Responded to the 2025 Tariffs",
+  "source": "Fed FEDS Notes (Sinem Hacıoğlu-Hoke, Leo Feler)",
+  "date": "2026-12-11",
+  "min": 11,
+  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
+  "why": "Using transaction data on about 5,000 product categories, the authors find about 20% tariff pass-through in 2025, so everyday prices were nearly 1% higher, while households cut real spending and quantities by nearly 3% in exposed categories, mostly in non-essentials, and low-income households lost about 0.7% of income against 0.1% for high-income ones. Consumers who said they were worried about tariffs cut back the most, which made it harder for firms to pass costs through at once and helps explain why tariffs were less inflationary than feared.",
+  "tags": [
+   "consumer",
+   "inflation",
+   "tariffs"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "From Escalator to Staircase: Outlook for 2027",
+  "source": "KKR Global Macro & Asset Allocation (Henry McVey; 92-page PDF, web summary ~14 min)",
+  "date": "2026-12-10",
+  "min": 14,
+  "url": "https://www.kkr.com/insights/outlook",
+  "why": "McVey keeps his view of a strong economy (nominal GDP 14% above its pre-COVID trend, productivity revised up to 4.9% annualized, AI about 90 bp or 36% of 2027 US GDP growth) but argues returns will be harder to earn, since S&P 500 EPS sits about 45% above trend and AI capex returns will face more scrutiny in 2027-28. The house call is higher-for-longer inflation, converging expected returns across asset classes, high grading in credit, and less correlated return sources such as carve-outs and royalties, with disintermediation risk flagged for software, cable, professional services and office.",
+  "tags": [
+   "macro",
+   "asset allocation",
+   "AI"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "The Structure of Technological Search",
+  "source": "Construction Physics (Brian Potter)",
+  "date": "2026-12-10",
+  "min": 16,
+  "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+  "why": "Potter models invention as costly search over an and-or tree, using Whittle's jet engine, the Wright brothers, Apollo and the Manhattan Project: at AND branches every element must work, so five 75% bets give only about a 24% chance of success. That is why serious programs limit novel parts to a small \"innovation budget\", run parallel approaches on the riskiest node, and test pieces cheaply in isolation, a useful lens for judging how much technical risk a capex-heavy project is really carrying.",
+  "tags": [
+   "innovation",
+   "industry structure"
+  ],
+  "paywall": false
+ },
+ {
   "title": "What has Europe’s post-2014 defence spending increase bought?",
   "source": "Bruegel (Jordan Becker, Francis X. Murphy, Ryan Van Wie)",
   "date": "2026-12-11",
@@ -11,8 +69,7 @@
    "fiscal policy",
    "Europe"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Are the Fed and the ECB drifting apart?",
@@ -26,8 +83,7 @@
    "rates",
    "financial stability"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
@@ -41,8 +97,7 @@
    "macro",
    "data"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Risk reclassified: The changing geography of homeowners insurance prices",
@@ -83,20 +138,6 @@
    "rates",
    "market structure",
    "sovereign debt"
-  ],
-  "paywall": false
- },
- {
-  "title": "Elastic in cash, inelastic in repo: Hedge funds in Europe’s sovereign bond and repo markets",
-  "source": "VoxEU/CEPR (Poinelli, Pelizzon, Tomio, Nguyen, Linzert)",
-  "date": "2026-12-04",
-  "min": 8,
-  "url": "https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets",
-  "why": "Using new SFTR data on who lends and borrows German Bunds, the authors find offshore hedge funds make up about 80% of repo demand and barely respond to price (elasticity 0.11), because their borrowing follows mechanically from cash-futures basis shorts, while the Eurosystem and the debt office supply about 60% of collateral and are the price-elastic side. That demand pushed Bund repo up to 60bp below the ECB deposit rate in 2022, and public securities lending kept repo about 15bp closer to policy, which makes facility design a real monetary-policy lever as basis trades grow.",
-  "tags": [
-   "market structure",
-   "repo",
-   "hedge funds"
   ],
   "paywall": false
  },
