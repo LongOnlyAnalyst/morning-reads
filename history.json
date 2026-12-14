@@ -1237,7 +1237,7 @@
   "source": "Bank of England, Bank Underground (Olga Turko, Andrew Preston)",
   "date": "2026-12-03",
   "listedOn": "2026-12-03",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.esrb.europa.eu/pub/pdf/wp/esrb.wp156.en.pdf",
@@ -1349,7 +1349,7 @@
   "source": "IMF Finance & Development, December 2026 issue (Ricardo Reis)",
   "date": "2026-12-03",
   "listedOn": "2026-12-07",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
@@ -1373,7 +1373,7 @@
   "source": "Odd Lots podcast (Bloomberg; Joe Weisenthal, Tracy Alloway with Gorjan Alagic)",
   "date": "2026-12-07",
   "listedOn": "2026-12-07",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://rhg.com/wp-content/uploads/2026/12/Recursive-Self-Denial-US-Tech-Controls-at-a-Crossroads.pdf",
@@ -1397,7 +1397,7 @@
   "source": "PIIE RealTime Economics (Jason Furman)",
   "date": "2026-12-06",
   "listedOn": "2026-12-08",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.man.com/insights/views-from-the-floor-2026-8-Dec",
@@ -1421,7 +1421,7 @@
   "source": "Rhodium Group (Charles Austin Jordan, Jeremy Smith)",
   "date": "2026-12-07",
   "listedOn": "2026-12-09",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
@@ -1445,7 +1445,7 @@
   "source": "IMF Blog (Silvana Tenreyro, Rodrigo Valdés)",
   "date": "2026-12-08",
   "listedOn": "2026-12-10",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
@@ -1453,7 +1453,7 @@
   "source": "The Diff (Byrne Hobart; free issue)",
   "date": "2026-12-07",
   "listedOn": "2026-12-10",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://cepr.org/voxeu/columns/stablecoins-and-genius-act-lessons-monetary-history",
@@ -1469,7 +1469,7 @@
   "source": "BIS Working Paper No 1404 (Cara Bordier, Angelo Ranaldo, Andreas Schrimpf; 89-page PDF, summary page ~3 min)",
   "date": "2026-12-04",
   "listedOn": "2026-12-10",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.energypolicy.columbia.edu/venezuelas-oil-revenues-under-us-control-and-the-implications-for-energy-relations-and-nation-building-qa/",
@@ -1517,7 +1517,7 @@
   "source": "Net Interest (Marc Rubinstein; paid post, free preview)",
   "date": "2026-12-12",
   "listedOn": "2026-12-13",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
@@ -1525,7 +1525,7 @@
   "source": "Fed FEDS Notes (Sinem Hacıoğlu-Hoke, Leo Feler)",
   "date": "2026-12-11",
   "listedOn": "2026-12-13",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.kkr.com/insights/outlook",
@@ -1533,7 +1533,7 @@
   "source": "KKR Global Macro & Asset Allocation (Henry McVey; 92-page PDF, web summary ~14 min)",
   "date": "2026-12-10",
   "listedOn": "2026-12-13",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
@@ -1541,6 +1541,46 @@
   "source": "Construction Physics (Brian Potter)",
   "date": "2026-12-10",
   "listedOn": "2026-12-13",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.fsb.org/2026/12/nonbank-leveraged-trading-strategies-in-sovereign-bond-markets-metrics-for-financial-stability-monitoring-consultation-report/",
+  "title": "Nonbank Leveraged Trading Strategies in Sovereign Bond Markets: Metrics for Financial Stability Monitoring (consultation report)",
+  "source": "Financial Stability Board",
+  "date": "2026-12-14",
+  "listedOn": "2026-12-14",
+  "status": "top"
+ },
+ {
+  "url": "https://cepr.org/voxeu/columns/cost-security-trade-effects-dual-use-export-controls",
+  "title": "The cost of security: The trade effects of dual-use export controls",
+  "source": "VoxEU/CEPR (Lilia Patrignani, Michele Savini Zangrandi)",
+  "date": "2026-12-14",
+  "listedOn": "2026-12-14",
+  "status": "top"
+ },
+ {
+  "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+  "title": "Is the US Running Out of People to Build Datacenters?",
+  "source": "SemiAnalysis (Nicolas Bontigui, Jeremie Eliahou Ontiveros, Dylan Patel; paid post, free preview)",
+  "date": "2026-12-12",
+  "listedOn": "2026-12-14",
+  "status": "top"
+ },
+ {
+  "url": "https://www.energypolicy.columbia.edu/grid-operators-prioritize-affordability-in-addressing-large-load-growth/",
+  "title": "Grid Operators Prioritize Affordability in Addressing Large-Load Growth",
+  "source": "Columbia CGEP, Energy Explained (Neil Chatterjee, Douglas J. Arent)",
+  "date": "2026-12-11",
+  "listedOn": "2026-12-14",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html",
+  "title": "Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
+  "source": "Fed FEDS Notes (Yannick Timmer)",
+  "date": "2026-12-11",
+  "listedOn": "2026-12-14",
   "status": "listed"
  }
 ]
