@@ -1,5 +1,50 @@
 [
  {
+  "title": "How far has China got in building an alternative monetary system?",
+  "source": "Bruegel (Alicia García-Herrero, Haoxin Mu; working paper)",
+  "date": "2026-12-15",
+  "min": 27,
+  "url": "https://www.bruegel.org/working-paper/how-far-has-china-got-building-alternative-monetary-system",
+  "why": "The paper argues the renminbi is going global as a trade-settlement and lending currency, pushed out through Chinese bank credit and home-built plumbing (CIPS, a possible Euroclear alternative), not as a reserve asset; its reserve share is still only about 2% even though China is 17% of world GDP. The open question it flags is whether new tools since June 2026, such as the RMB repo facility and CGB futures in Hong Kong, can draw in foreign investors without opening the capital account.",
+  "tags": [
+   "currencies",
+   "China",
+   "geopolitics"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "The Other AI Balance Sheet",
+  "source": "The Diff (Byrne Hobart; free issue)",
+  "date": "2026-12-14",
+  "min": 12,
+  "url": "https://www.thediff.co/archive/the-other-ai-balance-sheet/",
+  "why": "Hobart argues that credit and equity markets fund the known up-front costs of AI, while insurance and reinsurance are becoming the market that prices its unknown later costs, with labs such as Google reinsuring the AI liability policies insurers write. He expects AI-related legal liability to grow faster than AI revenue, which would effectively put a price on model misbehaviour; the issue also covers OpenAI's push for a 2027 IPO.",
+  "tags": [
+   "AI",
+   "insurance",
+   "AI credit"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "AI Computers",
+  "source": "Stratechery (Ben Thompson; free article)",
+  "date": "2026-12-14",
+  "min": 19,
+  "url": "https://stratechery.com/2026/ai-computers/",
+  "why": "Thompson argues that generative AI makes apps disposable, so Apple is making Microsoft's old mobile mistake by treating the iPhone as the AI hub rather than as one of many devices an AI agent uses. His fix is a Siri that stops depending on apps and an Apple that sells many more sensor-rich devices to make up for app revenue it expects to shrink.",
+  "tags": [
+   "AI",
+   "Apple",
+   "platforms"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
   "title": "Nonbank Leveraged Trading Strategies in Sovereign Bond Markets: Metrics for Financial Stability Monitoring (consultation report)",
   "source": "Financial Stability Board",
   "date": "2026-12-14",
@@ -11,8 +56,7 @@
    "financial stability",
    "rates"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "The cost of security: The trade effects of dual-use export controls",
@@ -26,8 +70,7 @@
    "geopolitics",
    "supply chains"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Is the US Running Out of People to Build Datacenters?",
@@ -41,8 +84,7 @@
    "datacenters",
    "labor"
   ],
-  "paywall": true,
-  "top": true
+  "paywall": true
  },
  {
   "title": "Grid Operators Prioritize Affordability in Addressing Large-Load Growth",
@@ -85,20 +127,6 @@
    "financial stability"
   ],
   "paywall": true
- },
- {
-  "title": "Consumer Sentiment Still Matters: How Consumers Responded to the 2025 Tariffs",
-  "source": "Fed FEDS Notes (Sinem Hacıoğlu-Hoke, Leo Feler)",
-  "date": "2026-12-11",
-  "min": 11,
-  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
-  "why": "Using transaction data on about 5,000 product categories, the authors find about 20% tariff pass-through in 2025, so everyday prices were nearly 1% higher, while households cut real spending and quantities by nearly 3% in exposed categories, mostly in non-essentials, and low-income households lost about 0.7% of income against 0.1% for high-income ones. Consumers who said they were worried about tariffs cut back the most, which made it harder for firms to pass costs through at once and helps explain why tariffs were less inflationary than feared.",
-  "tags": [
-   "consumer",
-   "inflation",
-   "tariffs"
-  ],
-  "paywall": false
  },
  {
   "title": "From Escalator to Staircase: Outlook for 2027",
@@ -152,20 +180,6 @@
    "central banks",
    "rates",
    "financial stability"
-  ],
-  "paywall": false
- },
- {
-  "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
-  "source": "Odd Lots podcast (Bloomberg; Joe Weisenthal, Tracy Alloway with Anna Wong)",
-  "date": "2026-12-10",
-  "min": 44,
-  "url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation-351887210/",
-  "why": "Recorded for CPI day, the day after the Fed hiked: Wong explains how the Bloomberg Price Project rebuilds CPI from alternative data (USDA surveys, vehicle transactions, rental listings, card and software purchases) into about 1,000 line items, and how its trimmed-mean read compares with the official numbers Warsh has pointed to. The useful bits for rates are her case that current goods inflation is diesel and freight pass-through rather than leftover tariffs, the software weight behind the PCE–CPI gap, and what is happening at the BLS. Summary is from the episode notes and a transcript summary (audio, not heard).",
-  "tags": [
-   "inflation",
-   "macro",
-   "data"
   ],
   "paywall": false
  },
@@ -263,20 +277,6 @@
    "macro",
    "energy",
    "monetary policy"
-  ],
-  "paywall": false
- },
- {
-  "title": "Stablecoins and the GENIUS Act: Lessons from monetary history",
-  "source": "VoxEU/CEPR (Michael Bordo, Carolyn Wilkins)",
-  "date": "2026-12-09",
-  "min": 7,
-  "url": "https://cepr.org/voxeu/columns/stablecoins-and-genius-act-lessons-monetary-history",
-  "why": "Drawing on Free Banking-era notes and national-bank notes, Bordo and Wilkins argue that one-to-one backing alone has never kept private money at par; it also took clearing, uniform rules and a crisis backstop, and the GENIUS Act still lacks a systemic liquidity backstop. With about $300 billion of mostly dollar stablecoins, simultaneous redemptions could force T-bill sales and repo unwinds, so the same links that add Treasury demand in calm markets could add stress in a sell-off.",
-  "tags": [
-   "stablecoins",
-   "market structure",
-   "financial stability"
   ],
   "paywall": false
  }

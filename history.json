@@ -1461,7 +1461,7 @@
   "source": "VoxEU/CEPR (Michael Bordo, Carolyn Wilkins)",
   "date": "2026-12-09",
   "listedOn": "2026-12-10",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bis.org/publications/working-paper-1404-term-structure-dollar-funding",
@@ -1501,7 +1501,7 @@
   "source": "Odd Lots podcast (Bloomberg; Joe Weisenthal, Tracy Alloway with Anna Wong)",
   "date": "2026-12-10",
   "listedOn": "2026-12-11",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.brookings.edu/articles/risk-reclassified-the-changing-geography-of-homeowners-insurance-prices/",
@@ -1525,7 +1525,7 @@
   "source": "Fed FEDS Notes (Sinem Hacıoğlu-Hoke, Leo Feler)",
   "date": "2026-12-11",
   "listedOn": "2026-12-13",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.kkr.com/insights/outlook",
@@ -1549,7 +1549,7 @@
   "source": "Financial Stability Board",
   "date": "2026-12-14",
   "listedOn": "2026-12-14",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://cepr.org/voxeu/columns/cost-security-trade-effects-dual-use-export-controls",
@@ -1557,7 +1557,7 @@
   "source": "VoxEU/CEPR (Lilia Patrignani, Michele Savini Zangrandi)",
   "date": "2026-12-14",
   "listedOn": "2026-12-14",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
@@ -1565,7 +1565,7 @@
   "source": "SemiAnalysis (Nicolas Bontigui, Jeremie Eliahou Ontiveros, Dylan Patel; paid post, free preview)",
   "date": "2026-12-12",
   "listedOn": "2026-12-14",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.energypolicy.columbia.edu/grid-operators-prioritize-affordability-in-addressing-large-load-growth/",
@@ -1582,5 +1582,29 @@
   "date": "2026-12-11",
   "listedOn": "2026-12-14",
   "status": "listed"
+ },
+ {
+  "url": "https://www.bruegel.org/working-paper/how-far-has-china-got-building-alternative-monetary-system",
+  "title": "How far has China got in building an alternative monetary system?",
+  "source": "Bruegel (Alicia García-Herrero, Haoxin Mu; working paper)",
+  "date": "2026-12-15",
+  "listedOn": "2026-12-15",
+  "status": "top"
+ },
+ {
+  "url": "https://www.thediff.co/archive/the-other-ai-balance-sheet/",
+  "title": "The Other AI Balance Sheet",
+  "source": "The Diff (Byrne Hobart; free issue)",
+  "date": "2026-12-14",
+  "listedOn": "2026-12-15",
+  "status": "top"
+ },
+ {
+  "url": "https://stratechery.com/2026/ai-computers/",
+  "title": "AI Computers",
+  "source": "Stratechery (Ben Thompson; free article)",
+  "date": "2026-12-14",
+  "listedOn": "2026-12-15",
+  "status": "top"
  }
 ]
