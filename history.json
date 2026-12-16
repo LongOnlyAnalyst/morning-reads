@@ -1365,7 +1365,7 @@
   "source": "BIS Quarterly Review (overview, with Box B on AI borrowers by Abbassi, Aldasoro, Rishabh)",
   "date": "2026-12-07",
   "listedOn": "2026-12-07",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/why-everyone-is-sounding-the-alarm-351635352/",
@@ -1429,7 +1429,7 @@
   "source": "Epoch AI, Data Insight (Benjamin Ou)",
   "date": "2026-12-07",
   "listedOn": "2026-12-09",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://cepr.org/voxeu/columns/us-economys-changing-vulnerability-oil-shocks",
@@ -1485,7 +1485,7 @@
   "source": "Bruegel (Jordan Becker, Francis X. Murphy, Ryan Van Wie)",
   "date": "2026-12-11",
   "listedOn": "2026-12-11",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart",
@@ -1509,7 +1509,7 @@
   "source": "Brookings, Hutchins Center (Judson Boomhower, Meredith Fowlie)",
   "date": "2026-12-09",
   "listedOn": "2026-12-11",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.netinterest.co/p/nvidias-unwind",
@@ -1541,7 +1541,7 @@
   "source": "Construction Physics (Brian Potter)",
   "date": "2026-12-10",
   "listedOn": "2026-12-13",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.fsb.org/2026/12/nonbank-leveraged-trading-strategies-in-sovereign-bond-markets-metrics-for-financial-stability-monitoring-consultation-report/",
@@ -1573,7 +1573,7 @@
   "source": "Columbia CGEP, Energy Explained (Neil Chatterjee, Douglas J. Arent)",
   "date": "2026-12-11",
   "listedOn": "2026-12-14",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html",
@@ -1589,7 +1589,7 @@
   "source": "Bruegel (Alicia García-Herrero, Haoxin Mu; working paper)",
   "date": "2026-12-15",
   "listedOn": "2026-12-15",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.thediff.co/archive/the-other-ai-balance-sheet/",
@@ -1597,7 +1597,7 @@
   "source": "The Diff (Byrne Hobart; free issue)",
   "date": "2026-12-14",
   "listedOn": "2026-12-15",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://stratechery.com/2026/ai-computers/",
@@ -1605,6 +1605,54 @@
   "source": "Stratechery (Ben Thompson; free article)",
   "date": "2026-12-14",
   "listedOn": "2026-12-15",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk",
+  "title": "Who is funding the AI build-out and who bears the risk?",
+  "source": "BIS Bulletin No 143 (Ulf Lewrick, Christian Schmieder, Tomas Stastny)",
+  "date": "2026-12-16",
+  "listedOn": "2026-12-16",
   "status": "top"
+ },
+ {
+  "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit",
+  "title": "Without AI Boom a Much Smaller Trade Deficit",
+  "source": "PIIE RealTime Economics (Jason Furman)",
+  "date": "2026-12-15",
+  "listedOn": "2026-12-16",
+  "status": "top"
+ },
+ {
+  "url": "https://cepr.org/voxeu/columns/unpacking-stock-bond-covariance-puzzle",
+  "title": "Unpacking the stock–bond covariance puzzle",
+  "source": "VoxEU/CEPR (Tobias Adrian, Andres Schneider)",
+  "date": "2026-12-15",
+  "listedOn": "2026-12-16",
+  "status": "top"
+ },
+ {
+  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
+  "title": "The evolution of short-term wholesale funding used by U.S. GSIBs",
+  "source": "Fed FEDS Notes (Akos Horvath, Jay Im)",
+  "date": "2026-12-15",
+  "listedOn": "2026-12-16",
+  "status": "listed"
+ },
+ {
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/a-novel-way-to-recover-the-equity-term-structure/",
+  "title": "A Novel Way to Recover the Equity Term Structure",
+  "source": "NY Fed Liberty Street Economics (Tomas Jankauskas)",
+  "date": "2026-12-15",
+  "listedOn": "2026-12-16",
+  "status": "listed"
+ },
+ {
+  "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
+  "title": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
+  "source": "Epoch AI, Data Insight (Henry Mann)",
+  "date": "2026-12-14",
+  "listedOn": "2026-12-16",
+  "status": "listed"
  }
 ]
