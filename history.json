@@ -1277,7 +1277,7 @@
   "source": "BIS Bulletin No 142 (Adam Cap, Sebastian Doerr, Kumar Rishabh)",
   "date": "2026-12-04",
   "listedOn": "2026-12-04",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bruegel.org/analysis/eurosystem-losses-interest-payments-banks-and-what-do-about-them",
@@ -1341,7 +1341,7 @@
   "source": "Citadel Securities, Global Macro Strategy (Frank Flight)",
   "date": "2026-12-04",
   "listedOn": "2026-12-07",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.imf.org/en/publications/fandd/issues/2026/12/fiscal-dominance-redux-ricardo-reis",
@@ -1437,7 +1437,7 @@
   "source": "VoxEU/CEPR (Leiva-León, Olivei, Patvakanian, Tang, Zakrajšek; Boston Fed)",
   "date": "2026-12-10",
   "listedOn": "2026-12-10",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.imf.org/en/blogs/articles/2026/12/08/timely-and-credible-fiscal-adjustment-can-lower-debt-risks-and-protect-durable-economic-growth",
@@ -1493,7 +1493,7 @@
   "source": "PIIE RealTime Economics (Patrick Honohan)",
   "date": "2026-12-10",
   "listedOn": "2026-12-11",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation-351887210/",
@@ -1589,7 +1589,7 @@
   "source": "Bruegel (Alicia García-Herrero, Haoxin Mu; working paper)",
   "date": "2026-12-15",
   "listedOn": "2026-12-15",
-  "status": "listed"
+  "status": "top"
  },
  {
   "url": "https://www.thediff.co/archive/the-other-ai-balance-sheet/",
@@ -1613,7 +1613,7 @@
   "source": "BIS Bulletin No 143 (Ulf Lewrick, Christian Schmieder, Tomas Stastny)",
   "date": "2026-12-16",
   "listedOn": "2026-12-16",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit",
@@ -1621,7 +1621,7 @@
   "source": "PIIE RealTime Economics (Jason Furman)",
   "date": "2026-12-15",
   "listedOn": "2026-12-16",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://cepr.org/voxeu/columns/unpacking-stock-bond-covariance-puzzle",
@@ -1629,7 +1629,7 @@
   "source": "VoxEU/CEPR (Tobias Adrian, Andres Schneider)",
   "date": "2026-12-15",
   "listedOn": "2026-12-16",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
@@ -1653,6 +1653,38 @@
   "source": "Epoch AI, Data Insight (Henry Mann)",
   "date": "2026-12-14",
   "listedOn": "2026-12-16",
+  "status": "listed"
+ },
+ {
+  "url": "https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf",
+  "title": "2027 Data Center Outlook (chart book)",
+  "source": "Apollo, Chief Economist (Torsten Slok, Huw van Steenis et al.; 104-page PDF)",
+  "date": "2026-12-16",
+  "listedOn": "2026-12-17",
+  "status": "top"
+ },
+ {
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
+  "title": "AI Exposure and the Rise of Labor Market Pessimism",
+  "source": "NY Fed Liberty Street Economics (Johnson, Kosar, Lee, Montalbano, van der Klaauw)",
+  "date": "2026-12-16",
+  "listedOn": "2026-12-17",
+  "status": "top"
+ },
+ {
+  "url": "https://www.citadelsecurities.com/news-and-insights/macro-thoughts/the-view-from-the-valley/",
+  "title": "The View From the Valley",
+  "source": "Citadel Securities, Some Macro Thoughts (Nohshad Shah)",
+  "date": "2026-12-12",
+  "listedOn": "2026-12-17",
+  "status": "listed"
+ },
+ {
+  "url": "https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/",
+  "title": "Winter Is Coming: The Diminishing Edge of Chinese AI Models",
+  "source": "Rhodium Group (Ciel Qi, Endeavour Tian)",
+  "date": "2026-12-10",
+  "listedOn": "2026-12-17",
   "status": "listed"
  }
 ]

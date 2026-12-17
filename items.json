@@ -1,5 +1,35 @@
 [
  {
+  "title": "2027 Data Center Outlook (chart book)",
+  "source": "Apollo, Chief Economist (Torsten Slok, Huw van Steenis et al.; 104-page PDF)",
+  "date": "2026-12-16",
+  "min": 25,
+  "url": "https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf",
+  "why": "Slok's team puts the whole AI-capex debate into one 104-page chart book: hyperscaler capex estimates keep being revised up, consensus has it at more than 3% of GDP for the next three years, and US data-center capacity is projected to roughly triple from about 65 GW in 2025 by 2030. The conclusion is that 2027 slowdown risks are rising, and the book charts each of the six drivers (widening hyperscaler and data-center spreads, power and grid limits, political opposition, Nvidia, revenue pressure, open-source share), which makes it a handy reference for tracking them.",
+  "tags": [
+   "AI capex",
+   "AI credit",
+   "macro"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "AI Exposure and the Rise of Labor Market Pessimism",
+  "source": "NY Fed Liberty Street Economics (Johnson, Kosar, Lee, Montalbano, van der Klaauw)",
+  "date": "2026-12-16",
+  "min": 5,
+  "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
+  "why": "Matching Survey of Consumer Expectations respondents to an occupational AI-exposure score, the NY Fed finds that a gap opened in 2024: by June 2026 high-exposure workers put their own year-ahead layoff odds about 3 points (28%) higher, and the odds of higher US unemployment 16 points (53%) higher, than low-exposure workers. The exposed group skews college-educated and higher-income, so AI anxiety may already be weighing on the expectations (and possibly the spending and saving) of the households that drive consumption.",
+  "tags": [
+   "AI",
+   "labor",
+   "consumer"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
   "title": "Who is funding the AI build-out and who bears the risk?",
   "source": "BIS Bulletin No 143 (Ulf Lewrick, Christian Schmieder, Tomas Stastny)",
   "date": "2026-12-16",
@@ -11,8 +41,7 @@
    "financial stability",
    "insurers"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Without AI Boom a Much Smaller Trade Deficit",
@@ -26,8 +55,7 @@
    "AI",
    "trade"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Unpacking the stock–bond covariance puzzle",
@@ -41,8 +69,7 @@
    "cross-asset",
    "positioning"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "The evolution of short-term wholesale funding used by U.S. GSIBs",
@@ -72,20 +99,6 @@
   "paywall": false
  },
  {
-  "title": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
-  "source": "Epoch AI, Data Insight (Henry Mann)",
-  "date": "2026-12-14",
-  "min": 3,
-  "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
-  "why": "Across 65 large AI sites started since 2022, Epoch finds a median of 31 months to reach 100 MW of IT power, with 41% of sites at least a year faster or slower; Colossus 1 took about four months, while some Stargate, Meta and CoreWeave sites are still short of the mark. The spread, and the speed of builds that reused factories or crypto-mining sites, matters for when capex actually turns into usable compute and revenue, a gap that also drives the AI-credit risk on this page.",
-  "tags": [
-   "AI",
-   "compute",
-   "data centers"
-  ],
-  "paywall": false
- },
- {
   "title": "How far has China got in building an alternative monetary system?",
   "source": "Bruegel (Alicia García-Herrero, Haoxin Mu; working paper)",
   "date": "2026-12-15",
@@ -96,6 +109,21 @@
    "currencies",
    "China",
    "geopolitics"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
+  "source": "Epoch AI, Data Insight (Henry Mann)",
+  "date": "2026-12-14",
+  "min": 3,
+  "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
+  "why": "Across 65 large AI sites started since 2022, Epoch finds a median of 31 months to reach 100 MW of IT power, with 41% of sites at least a year faster or slower; Colossus 1 took about four months, while some Stargate, Meta and CoreWeave sites are still short of the mark. The spread, and the speed of builds that reused factories or crypto-mining sites, matters for when capex actually turns into usable compute and revenue, a gap that also drives the AI-credit risk on this page.",
+  "tags": [
+   "AI",
+   "compute",
+   "data centers"
   ],
   "paywall": false
  },
@@ -156,6 +184,20 @@
   "paywall": false
  },
  {
+  "title": "The View From the Valley",
+  "source": "Citadel Securities, Some Macro Thoughts (Nohshad Shah)",
+  "date": "2026-12-12",
+  "min": 5,
+  "url": "https://www.citadelsecurities.com/news-and-insights/macro-thoughts/the-view-from-the-valley/",
+  "why": "After meetings in Silicon Valley, Shah separates creating AI value from capturing it: there is a large 'diffusion gap' in deployment, inference-efficiency targets as high as 1,000x threaten the economic life of today's compute, and investors can be right on AI growth but wrong on capital needs and returns. He also reads the December FOMC as hawkish (eight participants pencilled in three 2027 hikes, 2027 core PCE revised to 2.7% from 2.1% a year ago) and expects hikes in January and March before any pause.",
+  "tags": [
+   "AI",
+   "rates",
+   "macro"
+  ],
+  "paywall": false
+ },
+ {
   "title": "Is the US Running Out of People to Build Datacenters?",
   "source": "SemiAnalysis (Nicolas Bontigui, Jeremie Eliahou Ontiveros, Dylan Patel; paid post, free preview)",
   "date": "2026-12-12",
@@ -166,6 +208,20 @@
    "AI",
    "datacenters",
    "labor"
+  ],
+  "paywall": true
+ },
+ {
+  "title": "Nvidia’s Unwind",
+  "source": "Net Interest (Marc Rubinstein; paid post, free preview)",
+  "date": "2026-12-12",
+  "min": 10,
+  "url": "https://www.netinterest.co/p/nvidias-unwind",
+  "why": "Rubinstein reads Nvidia's latest 10-Q as a bank balance sheet: $114 billion of equity stakes (54% of shareholders' equity) plus $31 billion committed, $32 billion of neocloud revenue backstops, $3.5 billion of neocloud debt guarantees, and a $105 billion lease guarantee for OpenAI's Ohio site until OpenAI is rated A- or better. If the hub of AI financing pulls back, the ~150 neoclouds look like early aircraft lessors, where funding dried up in a downturn and the field consolidated around investment-grade balance sheets.",
+  "tags": [
+   "AI credit",
+   "AI",
+   "financial stability"
   ],
   "paywall": true
  },
@@ -184,18 +240,18 @@
   "paywall": false
  },
  {
-  "title": "Nvidia’s Unwind",
-  "source": "Net Interest (Marc Rubinstein; paid post, free preview)",
-  "date": "2026-12-12",
-  "min": 10,
-  "url": "https://www.netinterest.co/p/nvidias-unwind",
-  "why": "Rubinstein reads Nvidia's latest 10-Q as a bank balance sheet: $114 billion of equity stakes (54% of shareholders' equity) plus $31 billion committed, $32 billion of neocloud revenue backstops, $3.5 billion of neocloud debt guarantees, and a $105 billion lease guarantee for OpenAI's Ohio site until OpenAI is rated A- or better. If the hub of AI financing pulls back, the ~150 neoclouds look like early aircraft lessors, where funding dried up in a downturn and the field consolidated around investment-grade balance sheets.",
+  "title": "Winter Is Coming: The Diminishing Edge of Chinese AI Models",
+  "source": "Rhodium Group (Ciel Qi, Endeavour Tian)",
+  "date": "2026-12-10",
+  "min": 21,
+  "url": "https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/",
+  "why": "Rhodium argues that the three things that made Chinese models the default for cost-conscious US adopters (open weights, prices up to 60x below US frontier models, good-enough performance) are all eroding under a new US remote-compute rule, anti-distillation safeguards, domestic price hikes and US price cuts. Its data on Ascend versus Blackwell inference economics (about $17.60 vs $47.50 of revenue per accelerator-hour) and state funding tilted toward DeepSeek point to consolidation, which matters for model pricing, open-weight supply and the 'cheap Chinese tokens' bear case on US AI margins.",
   "tags": [
-   "AI credit",
    "AI",
-   "financial stability"
+   "China",
+   "geopolitics"
   ],
-  "paywall": true
+  "paywall": false
  },
  {
   "title": "From Escalator to Staircase: Outlook for 2027",
@@ -212,48 +268,6 @@
   "paywall": false
  },
  {
-  "title": "Are the Fed and the ECB drifting apart?",
-  "source": "PIIE RealTime Economics (Patrick Honohan)",
-  "date": "2026-12-10",
-  "min": 7,
-  "url": "https://www.piie.com/blogs/realtime-economics/2026/are-fed-and-ecb-drifting-apart",
-  "why": "The former Irish central bank governor compares how the two mandates have moved since the GFC: the ECB has been handed more (supervision, financial-stability coordination, a digital euro), while the Fed has been fenced in (Dodd-Frank limits on non-bank lending, no CBDC, a lighter-touch supervisory stance and staff cuts under Warsh's 'regime change'). He concludes the gap is not yet a 'yawning gulf' since both are hiking with inflation near twice target and swap lines and Basel cooperation are intact, but warns diverging approaches could hamper crisis management, which is timely the day after the Fed's hike and a week before the ECB meets.",
-  "tags": [
-   "central banks",
-   "rates",
-   "financial stability"
-  ],
-  "paywall": false
- },
- {
-  "title": "AI firms’ FX borrowing",
-  "source": "BIS Bulletin No 142 (Adam Cap, Sebastian Doerr, Kumar Rishabh)",
-  "date": "2026-12-04",
-  "min": 14,
-  "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
-  "why": "AI firms' bond issuance rose more than sixfold from the first half of 2024 to the first half of 2026 (USD 48 billion to USD 300 billion), with FX issuance near USD 90 billion; US AI firms' FX share went from zero to 26%, with euro issuance reaching about USD 34 billion, while smaller firms borrow through dollar loans. On current capex plans, AI issuance could equal 7–13% of outstanding euro corporate bonds and 33–56% of Swiss franc ones, and CDS spreads have widened more for AI firms with more FX debt, so this is a crowding-out and refinancing risk to watch outside the dollar market.",
-  "tags": [
-   "AI credit",
-   "credit markets",
-   "currencies"
-  ],
-  "paywall": false
- },
- {
-  "title": "Marking to Mark-AI-t",
-  "source": "Citadel Securities, Global Macro Strategy (Frank Flight)",
-  "date": "2026-12-04",
-  "min": 9,
-  "url": "https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/marking-to-mark-ai-t/",
-  "why": "Citadel moves from bearish to neutral on AI now that token-price deflation, permitting risk and flat enterprise spend look priced, favoring hyperscalers over neoclouds (about 35% outperformance since its Tokenomics 2.0 note) while flagging about $145bn of AI lock-up supply before year-end and simulated cyber outages that could hit over $100bn of repo funding. It also estimates financial conditions are about 100bp tighter than this year's easiest point, worth roughly -0.5pp to 2027 GDP against a +0.55pp hyperscaler capex impulse, with the dollar, not equities, the largest driver of the tightening.",
-  "tags": [
-   "AI",
-   "macro",
-   "financial conditions"
-  ],
-  "paywall": false
- },
- {
   "title": "Worried About Your AI Exposure? Check Your Momentum Risk First",
   "source": "Man Group, Views from the Floor (Monica Gupta, John Lidington)",
   "date": "2026-12-08",
@@ -264,20 +278,6 @@
    "positioning",
    "factors",
    "AI"
-  ],
-  "paywall": false
- },
- {
-  "title": "The US economy’s changing vulnerability to oil shocks",
-  "source": "VoxEU/CEPR (Leiva-León, Olivei, Patvakanian, Tang, Zakrajšek; Boston Fed)",
-  "date": "2026-12-10",
-  "min": 7,
-  "url": "https://cepr.org/voxeu/columns/us-economys-changing-vulnerability-oil-shocks",
-  "why": "With WTI up more than 50% between February and May 2026, the authors find the link between oil price jumps and year-ahead core inflation has weakened and the employment drag has essentially vanished, from about a 1.8-point hit to private payroll growth in the 1970s for a shock this size to roughly nil today. State data show supply-driven oil shocks now lift jobs and house prices in producing states like Texas, an offset that leaves the Fed more room to focus on the inflation side as it tightens.",
-  "tags": [
-   "macro",
-   "energy",
-   "monetary policy"
   ],
   "paywall": false
  }
