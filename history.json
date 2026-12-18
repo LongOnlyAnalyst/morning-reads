@@ -1405,7 +1405,7 @@
   "source": "Man Group, Views from the Floor (Monica Gupta, John Lidington)",
   "date": "2026-12-08",
   "listedOn": "2026-12-09",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.iif.com/Publications/ID/6816/IIF-Chief-Economist-Dispatch-AI-and-the-Global-Economy-in-2027",
@@ -1581,7 +1581,7 @@
   "source": "Fed FEDS Notes (Yannick Timmer)",
   "date": "2026-12-11",
   "listedOn": "2026-12-14",
-  "status": "listed"
+  "status": "expired"
  },
  {
   "url": "https://www.bruegel.org/working-paper/how-far-has-china-got-building-alternative-monetary-system",
@@ -1589,7 +1589,7 @@
   "source": "Bruegel (Alicia García-Herrero, Haoxin Mu; working paper)",
   "date": "2026-12-15",
   "listedOn": "2026-12-15",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.thediff.co/archive/the-other-ai-balance-sheet/",
@@ -1661,7 +1661,7 @@
   "source": "Apollo, Chief Economist (Torsten Slok, Huw van Steenis et al.; 104-page PDF)",
   "date": "2026-12-16",
   "listedOn": "2026-12-17",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
@@ -1669,7 +1669,7 @@
   "source": "NY Fed Liberty Street Economics (Johnson, Kosar, Lee, Montalbano, van der Klaauw)",
   "date": "2026-12-16",
   "listedOn": "2026-12-17",
-  "status": "top"
+  "status": "listed"
  },
  {
   "url": "https://www.citadelsecurities.com/news-and-insights/macro-thoughts/the-view-from-the-valley/",
@@ -1685,6 +1685,46 @@
   "source": "Rhodium Group (Ciel Qi, Endeavour Tian)",
   "date": "2026-12-10",
   "listedOn": "2026-12-17",
+  "status": "expired"
+ },
+ {
+  "url": "https://www.man.com/insights/systematic-equities-outlook-2027",
+  "title": "2027 Systematic Equities Outlook – How AI Capex Became the Tail Wagging the Dog",
+  "source": "Man Group, Man Numeric (Daniel Taylor)",
+  "date": "2026-12-18",
+  "listedOn": "2026-12-18",
+  "status": "top"
+ },
+ {
+  "url": "https://www.kansascityfed.org/research/economic-review/diverging-safe-havens-what-gold-dollar-divergence-reveals-about-risk-and-what-it-doesnt/",
+  "title": "Diverging Safe Havens: What Gold-Dollar Divergence Reveals About Risk (and What It Doesn’t)",
+  "source": "Kansas City Fed, Economic Review (Karlye Dilts Stedman, Hassan Aamir)",
+  "date": "2026-12-17",
+  "listedOn": "2026-12-18",
+  "status": "top"
+ },
+ {
+  "url": "https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit",
+  "title": "What's in a name? Defining private credit",
+  "source": "BIS Bulletin No 144 (Nathan Foley-Fisher, Costas Stephanou; 8-page PDF)",
+  "date": "2026-12-17",
+  "listedOn": "2026-12-18",
+  "status": "top"
+ },
+ {
+  "url": "https://www.brookings.edu/articles/opening-the-strait-of-hormuz-is-not-enough/",
+  "title": "Opening the Strait of Hormuz is not enough",
+  "source": "Brookings (Samantha Gross, Ryan Beane)",
+  "date": "2026-12-17",
+  "listedOn": "2026-12-18",
+  "status": "listed"
+ },
+ {
+  "url": "https://rhg.com/research/proposed-solar-controls-show-how-beijing-plans-to-curb-de-risking/",
+  "title": "Proposed Solar Controls Show How Beijing Plans to Curb De-risking",
+  "source": "Rhodium Group (Lauren D. Piper, Chris Hankin, Ankit Tiwari)",
+  "date": "2026-12-17",
+  "listedOn": "2026-12-18",
   "status": "listed"
  }
 ]

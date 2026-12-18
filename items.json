@@ -1,5 +1,78 @@
 [
  {
+  "title": "2027 Systematic Equities Outlook – How AI Capex Became the Tail Wagging the Dog",
+  "source": "Man Group, Man Numeric (Daniel Taylor)",
+  "date": "2026-12-18",
+  "min": 8,
+  "url": "https://www.man.com/insights/systematic-equities-outlook-2027",
+  "why": "Man Numeric charts how hyperscaler capex is now set to swallow essentially all combined operating cash flow across Microsoft, Amazon, Meta, Alphabet, and Oracle, pushing collective free cash flow negative in 2026–28 after Alphabet's $80B equity offering marked peak capex fever. After the second-half semiconductor pullback, MSCI World Technology trades below the global market forward P/E for the first time in nearly a decade while healthcare rerated from a 20% discount to a 15% premium, and Apple's 37x forward P/E versus 17x for its five mega-cap peers flips on a realized price-to-FCF basis.",
+  "tags": [
+   "AI capex",
+   "equities",
+   "valuations"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Diverging Safe Havens: What Gold-Dollar Divergence Reveals About Risk (and What It Doesn’t)",
+  "source": "Kansas City Fed, Economic Review (Karlye Dilts Stedman, Hassan Aamir)",
+  "date": "2026-12-17",
+  "min": 18,
+  "url": "https://www.kansascityfed.org/research/economic-review/diverging-safe-havens-what-gold-dollar-divergence-reveals-about-risk-and-what-it-doesnt/",
+  "why": "Using principal component analysis on daily gold and broad dollar moves from 1999 through August 2026, the KC Fed separates safe-haven co-movement (driven by souring global risk sentiment) from gold-dollar rotation, finding that changes in U.S. real interest rates are the primary driver of the post-2025 divergence. Running the same decomposition against the euro, yen, pound, and Swiss franc shows gold rotating similarly against all major reserve currencies, weakening the claim that the gold rally reflects uniquely U.S.-specific institutional risk.",
+  "tags": [
+   "currencies",
+   "commodities",
+   "rates"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "What's in a name? Defining private credit",
+  "source": "BIS Bulletin No 144 (Nathan Foley-Fisher, Costas Stephanou; 8-page PDF)",
+  "date": "2026-12-17",
+  "min": 15,
+  "url": "https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit",
+  "why": "Estimates of private credit range from $2 trillion to $40 trillion because market participants and regulators measure completely different slices of the ecosystem—from $1.5–2.1 trillion in narrow fund direct lending and $1.8–3.5 trillion in fund capital up to broad non-bank and addressable-market totals. The BIS maps borrowers, vehicles (drawdown/evergreen funds, BDCs, CLOs, rated feeders, SRTs), and ultimate holders like affiliated life insurers to show why a single headline size figure obscures who originates credit versus who actually bears the loss.",
+  "tags": [
+   "private credit",
+   "financial stability",
+   "market structure"
+  ],
+  "paywall": false,
+  "top": true
+ },
+ {
+  "title": "Opening the Strait of Hormuz is not enough",
+  "source": "Brookings (Samantha Gross, Ryan Beane)",
+  "date": "2026-12-17",
+  "min": 4,
+  "url": "https://www.brookings.edu/articles/opening-the-strait-of-hormuz-is-not-enough/",
+  "why": "Although Persian Gulf crude exports returned to prewar levels in September via shuttle tankers and overland pipelines—40% of non-Iranian crude now bypasses Hormuz versus 17% before the war—detours around the Cape of Good Hope pushed transport costs above $37/bbl in October (five times prewar levels) and kept VLCC rates more than double prior levels. Meanwhile, Qatar LNG exports sit near 30% of prewar volume after the Ras Laffan strike knocked 17% of capacity offline for at least three years, and Gulf refined product exports remain at roughly 50%, underscoring why damaged infrastructure matters as much as strait transit.",
+  "tags": [
+   "energy",
+   "geopolitics",
+   "supply chains"
+  ],
+  "paywall": false
+ },
+ {
+  "title": "Proposed Solar Controls Show How Beijing Plans to Curb De-risking",
+  "source": "Rhodium Group (Lauren D. Piper, Chris Hankin, Ankit Tiwari)",
+  "date": "2026-12-17",
+  "min": 15,
+  "url": "https://rhg.com/research/proposed-solar-controls-show-how-beijing-plans-to-curb-de-risking/",
+  "why": "Rhodium maps MOFCOM's proposed export controls on solar manufacturing machinery against its Clean Investment Monitor and estimates that up to 87% of ex-China polysilicon pipeline capacity, at least 27% of ingot-wafer capacity, and 19% of cell capacity ($7.8 billion of investment) are exposed. The rules mark a shift from controlling raw materials to gatekeeping turnkey production equipment and engineering talent, tightening Beijing's leverage over Western and Indian de-risking while favoring non-polysilicon thin-film incumbents like First Solar.",
+  "tags": [
+   "supply chains",
+   "China",
+   "energy"
+  ],
+  "paywall": false
+ },
+ {
   "title": "2027 Data Center Outlook (chart book)",
   "source": "Apollo, Chief Economist (Torsten Slok, Huw van Steenis et al.; 104-page PDF)",
   "date": "2026-12-16",
@@ -11,8 +84,7 @@
    "AI credit",
    "macro"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "AI Exposure and the Rise of Labor Market Pessimism",
@@ -26,8 +98,7 @@
    "labor",
    "consumer"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Who is funding the AI build-out and who bears the risk?",
@@ -110,8 +181,7 @@
    "China",
    "geopolitics"
   ],
-  "paywall": false,
-  "top": true
+  "paywall": false
  },
  {
   "title": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
@@ -226,34 +296,6 @@
   "paywall": true
  },
  {
-  "title": "Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
-  "source": "Fed FEDS Notes (Yannick Timmer)",
-  "date": "2026-12-11",
-  "min": 10,
-  "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html",
-  "why": "Using input-output exposure across 179 core PCE categories, the note finds refined products make up about 1.1% of core spending and pass through fully over roughly 18 months, so the ~90% rise in the refining PPI this year adds about 0.85% to the core PCE price level by end-2027 if prices hold. About 0.4 percentage point had already reached core inflation by September, which matters for how much of the Fed's hiking is responding to an energy cost shock rather than demand.",
-  "tags": [
-   "inflation",
-   "energy",
-   "rates"
-  ],
-  "paywall": false
- },
- {
-  "title": "Winter Is Coming: The Diminishing Edge of Chinese AI Models",
-  "source": "Rhodium Group (Ciel Qi, Endeavour Tian)",
-  "date": "2026-12-10",
-  "min": 21,
-  "url": "https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/",
-  "why": "Rhodium argues that the three things that made Chinese models the default for cost-conscious US adopters (open weights, prices up to 60x below US frontier models, good-enough performance) are all eroding under a new US remote-compute rule, anti-distillation safeguards, domestic price hikes and US price cuts. Its data on Ascend versus Blackwell inference economics (about $17.60 vs $47.50 of revenue per accelerator-hour) and state funding tilted toward DeepSeek point to consolidation, which matters for model pricing, open-weight supply and the 'cheap Chinese tokens' bear case on US AI margins.",
-  "tags": [
-   "AI",
-   "China",
-   "geopolitics"
-  ],
-  "paywall": false
- },
- {
   "title": "From Escalator to Staircase: Outlook for 2027",
   "source": "KKR Global Macro & Asset Allocation (Henry McVey; 92-page PDF, web summary ~14 min)",
   "date": "2026-12-10",
@@ -263,20 +305,6 @@
   "tags": [
    "macro",
    "asset allocation",
-   "AI"
-  ],
-  "paywall": false
- },
- {
-  "title": "Worried About Your AI Exposure? Check Your Momentum Risk First",
-  "source": "Man Group, Views from the Floor (Monica Gupta, John Lidington)",
-  "date": "2026-12-08",
-  "min": 4,
-  "url": "https://www.man.com/insights/views-from-the-floor-2026-8-Dec",
-  "why": "Man's data show the average correlation across global momentum, growth, tech, semis and South Korean equities tripled from about 0.2 in 2023 to about 0.6 in 2026, so 'diversified' sleeves sold off together in July, October and November, handing raw momentum its worst monthly loss of the 2000s in EM and its worst since 2009 in developed markets (July was a 3.5 standard deviation loss). Inside sectors the split is stark: semis ran +0.6 correlated with momentum and software -0.7, data-centre builders +0.5 and AI-exposed business services -0.6, which is a practical case for checking factor exposure by holding rather than by sector bucket.",
-  "tags": [
-   "positioning",
-   "factors",
    "AI"
   ],
   "paywall": false
